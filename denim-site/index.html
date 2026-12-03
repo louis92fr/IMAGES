@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REFAIT — Upcycled denim, remade in Paris</title>
+  <meta name="description" content="REFAIT reworks vintage jeans into one-of-one pieces, hand-cut and sewn in our Paris atelier." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo">REFAIT<span>®</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#collection">Collection</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="bag" aria-label="Bag">Bag (<span id="bagCount">0</span>)</button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow reveal">Upcycled denim — Paris</p>
+        <h1 class="reveal">Two jeans.<br /><em>One piece.</em></h1>
+        <p class="lead reveal">We take forgotten vintage denim, unpick it, and cut it into something new. Every garment is hand-sewn in our atelier and exists only once.</p>
+        <div class="hero-cta reveal">
+          <a href="#collection" class="btn">Shop the drop</a>
+          <a href="#atelier" class="link-arrow">Our process <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure class="hero-main reveal"><img src="assets/img/maxi-skirt-vest.jpg" alt="Model in a reworked denim vest and split maxi skirt beside a silver car" /></figure>
+        <figure class="hero-float reveal"><img src="assets/img/mini-skirt.jpg" alt="Reworked asymmetric denim mini skirt with satin top" /></figure>
+        <div class="hero-badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
+            <text><textPath href="#circ" textLength="286" lengthAdjust="spacing">PIÈCE UNIQUE • ONE OF ONE • </textPath></text></svg>
+          <span>1/1</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Remade in Paris</span><i>✦</i><span>One of one</span><i>✦</i><span>Zero new denim</span><i>✦</i><span>Hand-cut &amp; sewn</span><i>✦</i>
+        <span>Remade in Paris</span><i>✦</i><span>One of one</span><i>✦</i><span>Zero new denim</span><i>✦</i><span>Hand-cut &amp; sewn</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- COLLECTION -->
+    <section class="collection" id="collection">
+      <div class="section-head">
+        <p class="eyebrow">Drop 04 — Automne</p>
+        <h2 class="reveal">The <em>collection</em></h2>
+        <div class="filters" role="tablist">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="bottoms">Jeans</button>
+          <button data-filter="skirts">Skirts</button>
+          <button data-filter="tops">Tops</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-cat="skirts">
+          <div class="card-img"><img src="assets/img/mini-skirt.jpg" alt="La Mini Asymétrique" loading="lazy" /><span class="tag">1 of 1</span><button class="add" data-name="La Mini Asymétrique">Add to bag</button></div>
+          <div class="card-info"><div><h3>La Mini Asymétrique</h3><p>Light wash · raw hem · satin lining</p></div><span class="price">€185</span></div>
+        </article>
+        <article class="card reveal" data-cat="bottoms">
+          <div class="card-img"><img src="assets/img/khaki-pocket-jean.jpg" alt="Le Jean Kaki" loading="lazy" /><span class="tag">1 of 1</span><button class="add" data-name="Le Jean Kaki">Add to bag</button></div>
+          <div class="card-info"><div><h3>Le Jean Kaki</h3><p>Washed black · khaki pocket panels</p></div><span class="price">€240</span></div>
+        </article>
+        <article class="card reveal" data-cat="skirts tops">
+          <div class="card-img"><img src="assets/img/maxi-skirt-vest.jpg" alt="L'Ensemble Fendu" loading="lazy" /><span class="tag">Set</span><button class="add" data-name="L'Ensemble Fendu">Add to bag</button></div>
+          <div class="card-info"><div><h3>L'Ensemble Fendu</h3><p>Waistband vest · split maxi skirt</p></div><span class="price">€320</span></div>
+        </article>
+        <article class="card reveal" data-cat="bottoms">
+          <div class="card-img"><img src="assets/img/two-tone-night.jpg" alt="Le Jean Bicolore" loading="lazy" /><span class="tag">1 of 1</span><button class="add" data-name="Le Jean Bicolore">Add to bag</button></div>
+          <div class="card-info"><div><h3>Le Jean Bicolore</h3><p>Grey &amp; black · panelled wide leg</p></div><span class="price">€260</span></div>
+        </article>
+        <article class="card reveal" data-cat="tops">
+          <div class="card-img"><img src="assets/img/croissant.jpg" alt="Le Bustier Indigo" loading="lazy" /><span class="tag">1 of 1</span><button class="add" data-name="Le Bustier Indigo">Add to bag</button></div>
+          <div class="card-info"><div><h3>Le Bustier Indigo</h3><p>Dark rinse · waistband neckline</p></div><span class="price">€140</span></div>
+        </article>
+        <article class="card reveal" data-cat="skirts">
+          <div class="card-img"><img src="assets/img/night-duo.jpg" alt="La Mini Patch" loading="lazy" /><span class="tag sold">Sold</span><button class="add" disabled>Sold out</button></div>
+          <div class="card-info"><div><h3>La Mini Patch</h3><p>Mid blue · black pocket patches</p></div><span class="price">€195</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto">
+      <p class="reveal">“Nothing new was made.<br /><em>Everything was remade.</em>”</p>
+    </section>
+
+    <!-- ATELIER / PROCESS -->
+    <section class="atelier" id="atelier">
+      <div class="section-head">
+        <p class="eyebrow">L'atelier</p>
+        <h2 class="reveal">From forgotten<br />to <em>one of one</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <figure><img src="assets/img/raw-jean.jpg" alt="A pair of vintage straight-leg jeans on a rail" loading="lazy" /></figure>
+          <span class="num">01</span>
+          <h3>Sourced</h3>
+          <p>We hunt for vintage jeans with history: good cotton, honest fades, real wear. Each pair is washed and graded by hand.</p>
+        </div>
+        <div class="step reveal">
+          <figure><img src="assets/img/atelier.jpg" alt="Designer measuring denim over paper patterns in the atelier" loading="lazy" /></figure>
+          <span class="num">02</span>
+          <h3>Cut</h3>
+          <p>Seams are unpicked, patterns laid out, pockets and waistbands moved where they were never meant to be.</p>
+        </div>
+        <div class="step reveal">
+          <figure><img src="assets/img/rack-street.jpg" alt="Two models beside a rail of reworked denim on a Paris street" loading="lazy" /></figure>
+          <span class="num">03</span>
+          <h3>Remade</h3>
+          <p>Sewn piece by piece in Paris. Because no two jeans fade alike, no two REFAIT garments are ever the same.</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="reveal"><strong data-count="2">0</strong><span>vintage pairs per piece</span></div>
+        <div class="reveal"><strong data-count="0">0</strong><span>metres of new denim</span></div>
+        <div class="reveal"><strong data-count="100" data-suffix="%">0</strong><span>hand-sewn in Paris</span></div>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK -->
+    <section class="lookbook" id="lookbook">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow">Lookbook</p>
+          <h2 class="reveal">Worn in <em>the city</em></h2>
+        </div>
+        <p class="hint">Drag or scroll →</p>
+      </div>
+      <div class="rail" id="rail">
+        <figure class="tall"><img src="assets/img/night-duo.jpg" alt="Couple in reworked denim at night" loading="lazy" /><figcaption>Nuit, Amsterdam</figcaption></figure>
+        <figure><img src="assets/img/croissant.jpg" alt="Two friends sharing a giant croissant in denim" loading="lazy" /><figcaption>Le petit-déj</figcaption></figure>
+        <figure class="tall"><img src="assets/img/two-tone-night.jpg" alt="Two-tone panelled jeans with black leather boots" loading="lazy" /><figcaption>Bicolore</figcaption></figure>
+        <figure><img src="assets/img/rack-street.jpg" alt="Denim rail on a Paris street" loading="lazy" /><figcaption>Rue du Marais</figcaption></figure>
+        <figure class="tall"><img src="assets/img/mini-skirt.jpg" alt="Asymmetric mini skirt against a stone wall" loading="lazy" /><figcaption>Pierre &amp; satin</figcaption></figure>
+        <figure><img src="assets/img/khaki-pocket-jean.jpg" alt="Grey jeans with khaki pockets in an autumn park" loading="lazy" /><figcaption>Automne</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="contact">
+      <div class="nl-img"><img src="assets/img/atelier.jpg" alt="" loading="lazy" /></div>
+      <div class="nl-text">
+        <p class="eyebrow">Next drop</p>
+        <h2>Pieces sell once.<br /><em>Be first.</em></h2>
+        <p>Join the list for early access to each drop, atelier notes, and bespoke rework slots for your own jeans.</p>
+        <form id="nlForm" class="nl-form">
+          <input type="email" required placeholder="Your email" aria-label="Email" />
+          <button type="submit" class="btn">Join</button>
+        </form>
+        <p class="nl-ok" id="nlOk" hidden>Merci — you're on the list.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-logo">REFAIT</div>
+    <div class="footer-cols">
+      <div><h4>Shop</h4><a href="#collection">Collection</a><a href="#contact">Bespoke rework</a><a href="#contact">Gift card</a></div>
+      <div><h4>Maison</h4><a href="#atelier">Atelier</a><a href="#lookbook">Lookbook</a><a href="#contact">Stockists</a></div>
+      <div><h4>Contact</h4><a href="mailto:hello@refait.paris">hello@refait.paris</a><a href="#">Instagram</a><a href="#">TikTok</a></div>
+    </div>
+    <p class="fine">© 2026 REFAIT — Remade in Paris</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="assets/main.js"></script>
+</body>
+</html>
