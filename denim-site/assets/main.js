@@ -7,14 +7,26 @@ onScroll();
 // Mobile menu
 const burger = document.getElementById('burger');
 const navLinks = document.getElementById('navLinks');
-burger.addEventListener('click', () => {
-  burger.classList.toggle('open');
-  navLinks.classList.toggle('open');
+function setMenu(open) {
+  burger.classList.toggle('open', open);
+  navLinks.classList.toggle('open', open);
+  document.body.classList.toggle('menu-open', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+burger.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+matchMedia('(min-width: 721px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+// Sticky mobile call-to-action: hidden while the hero button or the sign-up form is on screen
+const mCta = document.getElementById('mCta');
+const ctaVisible = new Set();
+const ctaIO = new IntersectionObserver(entries => {
+  entries.forEach(e => e.isIntersecting ? ctaVisible.add(e.target) : ctaVisible.delete(e.target));
+  mCta.classList.toggle('hidden', ctaVisible.size > 0);
 });
-navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  burger.classList.remove('open');
-  navLinks.classList.remove('open');
-}));
+[document.querySelector('.hero-cta'), document.getElementById('join')].forEach(el => el && ctaIO.observe(el));
 
 // Reveal on scroll
 const io = new IntersectionObserver(entries => {
@@ -46,6 +58,7 @@ document.getElementById('nlForm').addEventListener('submit', e => {
   e.preventDefault();
   e.target.hidden = true;
   document.getElementById('nlOk').hidden = false;
+  document.activeElement.blur();
 });
 
 // Drag-to-scroll lookbook rail

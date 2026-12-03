@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f2eee7" />
+  <meta property="og:title" content="CONTINUUM — Denim Collection" />
+  <meta property="og:description" content="nothing ends. it changes form. Coming soon." />
+  <meta property="og:image" content="assets/img/maxi-skirt-vest.jpg" />
+  <link rel="preload" as="image" href="assets/img/m/maxi-skirt-vest.jpg" media="(max-width: 960px)" />
   <title>CONTINUUM — Denim Collection</title>
   <meta name="description" content="nothing ends. it changes form. CONTINUUM is a denim collection built from what already exists — reworked, reconstructed, reimagined." />
   <link rel="icon" href="assets/img/continuum-patch.webp" />
@@ -21,10 +26,14 @@
       <a href="#process">Process</a>
       <a href="#lookbook">Lookbook</a>
       <a href="#join">Coming soon</a>
+      <div class="menu-extra">
+        <a href="#join" class="btn">Get notified</a>
+        <a href="https://www.instagram.com/continuum.dg/" target="_blank" rel="noopener" class="menu-ig">@continuum.dg</a>
+      </div>
     </nav>
     <div class="nav-right">
       <a href="#join" class="nav-cta">Get notified</a>
-      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
     </div>
   </header>
 
@@ -42,8 +51,8 @@
         </div>
       </div>
       <div class="hero-media">
-        <figure class="hero-main reveal"><img src="assets/img/maxi-skirt-vest.jpg" alt="Model in a reworked denim vest and split maxi skirt beside a silver car" /></figure>
-        <figure class="hero-float reveal"><img src="assets/img/mini-skirt.jpg" alt="Reworked asymmetric denim mini skirt with satin top" /></figure>
+        <figure class="hero-main reveal"><img fetchpriority="high" src="assets/img/maxi-skirt-vest.jpg" srcset="assets/img/m/maxi-skirt-vest.jpg 720w, assets/img/maxi-skirt-vest.jpg 1320w" sizes="(max-width: 960px) 82vw, 40vw" width="1320" height="1465" decoding="async" alt="Model in a reworked denim vest and split maxi skirt beside a silver car" /></figure>
+        <figure class="hero-float reveal"><img src="assets/img/mini-skirt.jpg" srcset="assets/img/m/mini-skirt.jpg 720w, assets/img/mini-skirt.jpg 1320w" sizes="(max-width: 960px) 36vw, 18vw" width="1320" height="1489" decoding="async" alt="Reworked asymmetric denim mini skirt with satin top" /></figure>
         <div class="hero-badge" aria-hidden="true">
           <svg viewBox="0 0 140 140"><defs><path id="circ" d="M70,70 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0" /></defs>
             <text><textPath href="#circ" textLength="374" lengthAdjust="spacing">NOTHING ENDS • IT CHANGES FORM • </textPath></text></svg>
@@ -75,27 +84,27 @@
 
       <div class="grid">
         <article class="card reveal" data-cat="skirts">
-          <div class="card-img"><img src="assets/img/mini-skirt.jpg" alt="Asymmetric mini skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/mini-skirt.jpg" srcset="assets/img/m/mini-skirt.jpg 720w, assets/img/mini-skirt.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1489" decoding="async" alt="Asymmetric mini skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Asymmetric mini</h3><p>light wash · raw hem · satin underlayer</p></div><span class="num-tag">01</span></div>
         </article>
         <article class="card reveal" data-cat="bottoms">
-          <div class="card-img"><img src="assets/img/khaki-pocket-jean.jpg" alt="Grey jeans with khaki pocket panels" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/khaki-pocket-jean.jpg" srcset="assets/img/m/khaki-pocket-jean.jpg 720w, assets/img/khaki-pocket-jean.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1960" decoding="async" alt="Grey jeans with khaki pocket panels" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Khaki pocket jean</h3><p>washed grey · grafted khaki pockets</p></div><span class="num-tag">02</span></div>
         </article>
         <article class="card reveal" data-cat="skirts tops">
-          <div class="card-img"><img src="assets/img/maxi-skirt-vest.jpg" alt="Denim vest and split maxi skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/maxi-skirt-vest.jpg" srcset="assets/img/m/maxi-skirt-vest.jpg 720w, assets/img/maxi-skirt-vest.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1465" decoding="async" alt="Denim vest and split maxi skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Vest &amp; split maxi</h3><p>waistband vest · split maxi skirt</p></div><span class="num-tag">03</span></div>
         </article>
         <article class="card reveal" data-cat="bottoms">
-          <div class="card-img"><img src="assets/img/two-tone-night.jpg" alt="Two-tone panelled jeans" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/two-tone-night.jpg" srcset="assets/img/m/two-tone-night.jpg 720w, assets/img/two-tone-night.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1480" decoding="async" alt="Two-tone panelled jeans" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Two-tone jean</h3><p>grey &amp; black · panelled wide leg</p></div><span class="num-tag">04</span></div>
         </article>
         <article class="card reveal" data-cat="tops">
-          <div class="card-img"><img src="assets/img/croissant.jpg" alt="Dark denim bustier top" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/croissant.jpg" srcset="assets/img/m/croissant.jpg 720w, assets/img/croissant.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1425" decoding="async" alt="Dark denim bustier top" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Denim bustier</h3><p>dark rinse · waistband neckline</p></div><span class="num-tag">05</span></div>
         </article>
         <article class="card reveal" data-cat="skirts">
-          <div class="card-img"><img src="assets/img/night-duo.jpg" alt="Patched denim mini skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
+          <div class="card-img"><img src="assets/img/night-duo.jpg" srcset="assets/img/m/night-duo.jpg 720w, assets/img/night-duo.jpg 1320w" sizes="(max-width: 720px) 50vw, (max-width: 960px) 45vw, 30vw" width="1320" height="1590" decoding="async" alt="Patched denim mini skirt" loading="lazy" /><span class="tag">Coming soon</span><a href="#join" class="add">Notify me</a></div>
           <div class="card-info"><div><h3>Patched mini</h3><p>mid blue · black pocket panels</p></div><span class="num-tag">06</span></div>
         </article>
       </div>
@@ -115,19 +124,19 @@
       </div>
       <div class="steps">
         <div class="step reveal">
-          <figure><img src="assets/img/raw-jean.jpg" alt="A pair of vintage straight-leg jeans on a rail" loading="lazy" /></figure>
+          <figure><img src="assets/img/raw-jean.jpg" srcset="assets/img/m/raw-jean.jpg 720w, assets/img/raw-jean.jpg 957w" sizes="(max-width: 720px) 80vw, 30vw" width="957" height="1575" decoding="async" alt="A pair of vintage straight-leg jeans on a rail" loading="lazy" /></figure>
           <span class="num">01</span>
           <h3>reworked</h3>
           <p>Every piece starts as a pair of jeans that already lived a life. Nothing new is woven, and the fades, wear and history all stay.</p>
         </div>
         <div class="step reveal">
-          <figure><img src="assets/img/atelier.jpg" alt="Designer measuring denim over paper patterns" loading="lazy" /></figure>
+          <figure><img src="assets/img/atelier.jpg" srcset="assets/img/m/atelier.jpg 720w, assets/img/atelier.jpg 1320w" sizes="(max-width: 720px) 80vw, 30vw" width="1320" height="1512" decoding="async" alt="Designer measuring denim over paper patterns" loading="lazy" /></figure>
           <span class="num">02</span>
           <h3>reconstructed</h3>
           <p>Seams are opened, patterns laid over the denim, and waistbands, pockets and panels are moved to where they were never meant to be.</p>
         </div>
         <div class="step reveal">
-          <figure><img src="assets/img/rack-street.jpg" alt="Two models beside a rail of reworked denim on the street" loading="lazy" /></figure>
+          <figure><img src="assets/img/rack-street.jpg" srcset="assets/img/m/rack-street.jpg 720w, assets/img/rack-street.jpg 1320w" sizes="(max-width: 720px) 80vw, 30vw" width="1320" height="1440" decoding="async" alt="Two models beside a rail of reworked denim on the street" loading="lazy" /></figure>
           <span class="num">03</span>
           <h3>reimagined</h3>
           <p>What comes out is something else entirely. Imperfect on purpose and one of a kind, it is the same denim in a new form.</p>
@@ -145,25 +154,25 @@
         <p class="hint">Drag or scroll →</p>
       </div>
       <div class="rail" id="rail">
-        <figure class="tall"><img src="assets/img/night-duo.jpg" alt="Couple in reworked denim at night" loading="lazy" /></figure>
-        <figure><img src="assets/img/croissant.jpg" alt="Two friends sharing a giant croissant in denim" loading="lazy" /></figure>
-        <figure class="tall"><img src="assets/img/two-tone-night.jpg" alt="Two-tone panelled jeans with black leather boots" loading="lazy" /></figure>
-        <figure><img src="assets/img/rack-street.jpg" alt="Denim rail on the street" loading="lazy" /></figure>
-        <figure class="tall"><img src="assets/img/mini-skirt.jpg" alt="Asymmetric mini skirt against a stone wall" loading="lazy" /></figure>
-        <figure><img src="assets/img/khaki-pocket-jean.jpg" alt="Grey jeans with khaki pockets in an autumn park" loading="lazy" /></figure>
+        <figure class="tall"><img src="assets/img/night-duo.jpg" srcset="assets/img/m/night-duo.jpg 720w, assets/img/night-duo.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1590" decoding="async" alt="Couple in reworked denim at night" loading="lazy" /></figure>
+        <figure><img src="assets/img/croissant.jpg" srcset="assets/img/m/croissant.jpg 720w, assets/img/croissant.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1425" decoding="async" alt="Two friends sharing a giant croissant in denim" loading="lazy" /></figure>
+        <figure class="tall"><img src="assets/img/two-tone-night.jpg" srcset="assets/img/m/two-tone-night.jpg 720w, assets/img/two-tone-night.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1480" decoding="async" alt="Two-tone panelled jeans with black leather boots" loading="lazy" /></figure>
+        <figure><img src="assets/img/rack-street.jpg" srcset="assets/img/m/rack-street.jpg 720w, assets/img/rack-street.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1440" decoding="async" alt="Denim rail on the street" loading="lazy" /></figure>
+        <figure class="tall"><img src="assets/img/mini-skirt.jpg" srcset="assets/img/m/mini-skirt.jpg 720w, assets/img/mini-skirt.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1489" decoding="async" alt="Asymmetric mini skirt against a stone wall" loading="lazy" /></figure>
+        <figure><img src="assets/img/khaki-pocket-jean.jpg" srcset="assets/img/m/khaki-pocket-jean.jpg 720w, assets/img/khaki-pocket-jean.jpg 1320w" sizes="(max-width: 720px) 78vw, 400px" width="1320" height="1960" decoding="async" alt="Grey jeans with khaki pockets in an autumn park" loading="lazy" /></figure>
       </div>
     </section>
 
     <!-- COMING SOON -->
     <section class="newsletter" id="join">
-      <div class="nl-img"><img src="assets/img/atelier.jpg" alt="" loading="lazy" /></div>
+      <div class="nl-img"><img src="assets/img/atelier.jpg" srcset="assets/img/m/atelier.jpg 720w, assets/img/atelier.jpg 1320w" sizes="(max-width: 960px) 100vw, 50vw" width="1320" height="1512" decoding="async" alt="" loading="lazy" /></div>
       <div class="nl-text">
         <img class="nl-patch" src="assets/img/continuum-patch.webp" alt="CONTINUUM patch" />
         <p class="eyebrow">CONTINUUM — denim collection</p>
         <h2>coming <em>soon.</em></h2>
         <p>Every piece exists once. Leave your email and you'll know the moment the collection opens.</p>
         <form id="nlForm" class="nl-form">
-          <input type="email" required placeholder="Your email" aria-label="Email" />
+          <input type="email" required placeholder="Your email" aria-label="Email" autocomplete="email" inputmode="email" enterkeyhint="send" />
           <button type="submit" class="btn">Notify me</button>
         </form>
         <p class="nl-ok" id="nlOk" hidden>thank you, you'll be the first to know.</p>
@@ -180,6 +189,8 @@
     </div>
     <p class="fine">© 2026 CONTINUUM — reworked, reconstructed, reimagined.</p>
   </footer>
+
+  <a href="#join" class="m-cta" id="mCta"><img src="assets/img/continuum-patch.webp" alt="" width="28" height="28" />Coming soon — get notified</a>
 
   <script src="assets/main.js"></script>
 </body>
