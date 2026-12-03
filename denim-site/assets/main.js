@@ -16,13 +16,11 @@ navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   navLinks.classList.remove('open');
 }));
 
-// Reveal on scroll + count-up stats
+// Reveal on scroll
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (!e.isIntersecting) return;
     e.target.classList.add('in');
-    const n = e.target.querySelector('[data-count]');
-    if (n) countUp(n);
     io.unobserve(e.target);
   });
 }, { threshold: 0.15 });
@@ -30,17 +28,6 @@ document.querySelectorAll('.reveal').forEach((el, i) => {
   el.style.transitionDelay = `${(i % 3) * 90}ms`;
   io.observe(el);
 });
-
-function countUp(el) {
-  const target = +el.dataset.count, suffix = el.dataset.suffix || '';
-  const start = performance.now(), dur = 1400;
-  const tick = now => {
-    const p = Math.min((now - start) / dur, 1);
-    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
-    if (p < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-}
 
 // Collection filters
 document.querySelectorAll('.filters button').forEach(btn => {
@@ -51,25 +38,6 @@ document.querySelectorAll('.filters button').forEach(btn => {
     document.querySelectorAll('.card').forEach(c => {
       c.classList.toggle('hide', f !== 'all' && !c.dataset.cat.split(' ').includes(f));
     });
-  });
-});
-
-// Bag + toast
-const toast = document.getElementById('toast');
-const bagCount = document.getElementById('bagCount');
-let toastTimer;
-function showToast(msg) {
-  toast.textContent = msg;
-  toast.classList.add('show');
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
-}
-document.querySelectorAll('.add:not(:disabled)').forEach(btn => {
-  btn.addEventListener('click', () => {
-    bagCount.textContent = +bagCount.textContent + 1;
-    btn.textContent = 'In your bag';
-    btn.disabled = true;
-    showToast(`${btn.dataset.name} — added to bag`);
   });
 });
 
