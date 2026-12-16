@@ -2,95 +2,77 @@
 
 ---
 
-## Native 1: Angle B, "They're not worn out, just dirty"
+## Native 1: Angle A, "The grandpa hack"
 
-**Why this version:** It keeps what makes B work: an expert talks her out of spending $180 again. The expert is new, though: a shoe repairman, whose whole trade is saving shoes. The story also runs a "my mother always asked the shoe man first" thread, which speaks to how this generation was raised: you don't throw things out.
+**Why this version:** The grandpa hack has brought in the most new customers of any Kaliteas native (555 on $26.6k), and the same story first won as a video at about $345k. That is the kind of ad that can take real budget. This version keeps what makes it work: her grandpa sold shoes, the banging is wrecking them, and she keeps the machine and just adds the bag. The scene is new: he hears the banging from the living room before he ever sees the shoes. That sound is the part of the problem every buyer already knows.
 
-**Headline:** Your Hokas Aren't Worn Out. They're Just Dirty. 👟
+**Headline:** Keep Washing Your Hokas in the Machine. Just Do This First. 👟
 
 **Native:**
 
-I was on my way to buy the same $180 Hokas again when the old shoe repairman in our town looked at my feet and said, "Don't you dare."
+My grandpa heard my Hokas banging in the washing machine from the living room. He's 91, and I have never seen him get out of a chair that fast.
 
-I wear my white Hokas almost every day. Morning walks, the grocery store, chasing my grandson around the park. Two years of that and they looked finished. Grey at the toes. Brown soles. A dark ring all the way around the edge that nothing would take off.
+I've always washed my white Hokas in the machine. I know it isn't gentle. But scrubbing them by hand takes forever and they never come out really clean, and the machine actually gets them white. When the banging starts, I just turn up the TV.
 
-I'd scrubbed them on the back porch with dish soap and an old toothbrush more Saturdays than I can count. Lately I'd been tossing them in the washing machine and listening to them bang around the whole cycle. They never came out white.
+Grandpa was staying with us for a week after his knee replacement. He was doing the crossword in pen when the thumping started.
 
-Every time I looked down on my walk, I felt a little older.
+"What is that racket?"
 
-So I gave up. I put $180 in my purse and headed for the running store.
+"My sneakers."
 
-On the way, I stopped at the shoe repair shop on Main Street to pick up my husband's boots.
+"In the washer?" He was already reaching for his cane. "Turn it off."
 
-Walt looked at my feet before he looked at my face. Shoe men always do.
+Grandpa ran a shoe store in Dayton for 44 years. He can still guess your shoe size from across a room. So I turned it off.
 
-"What happened to those?"
+He fished one dripping shoe out of the drum and held it under the light. He pushed on the back of the heel with his thumb. It folded right in.
 
-I told him they were worn out and I was buying new ones that afternoon.
+"This part is supposed to stand up on its own," he said. "It's what keeps your foot straight. Yours is mush."
 
-Walt has been at that bench for over 50 years. It was his father's shop before that. My mother took our school shoes there. She never threw out a pair of shoes in her life without asking the shoe man first.
+He turned the shoe over and showed me where the sole was starting to lift at the toe. Then he set it on the dryer and looked at me over his glasses.
 
-I'd forgotten that.
+"For 44 years, people brought shoes back to my store saying they were defective. I asked every one of them the same question. 'You wash these in the machine?' I kept a box in the back room for those. Your grandmother called it the washing machine box."
 
-"Take one off," he said.
+"So I have to scrub them by hand now?"
 
-He held it under his lamp and turned it over. He bent it at the toe and watched where it creased. He squeezed the heel. Firm. He ran his thumbnail along the line where the sole meets the top. Tight all the way around.
+He laughed. "You? You won't."
 
-Then he reached behind him and set somebody else's shoe on the counter. The heel had caved in. The foam was cracked like an old garden hose.
+He knows me.
 
-"See the bottom? Smooth. That's a worn-out shoe," he said. "Yours still have all their tread. They're dirty. That's all. Don't you dare buy new ones."
+"Keep the machine. The machine isn't the problem. The banging is. A shoe in the wash needs two things. Something scrubbing it, and something between it and that drum. And one shoe at a time, so they don't kick each other to pieces."
 
-He asked how I'd been cleaning them, and I told him about the toothbrush and the washing machine.
+That was the hack. Two things, one shoe at a time.
 
-"You wouldn't clean a carpet with a toothbrush," he said. "That mesh is a carpet. The dirt is down in the pile. You're only scrubbing the top."
+That night I went looking for something that did both, and I found a padded bag made for exactly this. The inside is lined with over a thousand soft fibers that scrub the shoe as the drum turns. The outside is thick padding, so the shoe never touches the drum. One shoe per bag.
 
-"And the machine?"
+When the bags came, I handed one to Grandpa before I'd even opened the other. He turned it inside out. Ran his fingers through the fibers. Squeezed the padding between his thumb and finger.
 
-He shook his head. "Half the shoes on this bench came apart in a washing machine. An hour of slamming into a steel drum. Keep that up and you really will need new ones."
+"That's it," he said. "That's what I meant."
 
-Then he leaned on the counter.
+He insisted on supervising the first wash. He pulled a kitchen chair into the laundry room and sat there with his crossword for the whole cycle. Cold water. Regular detergent.
 
-"People pay me twenty dollars a pair to clean their sneakers. I probably shouldn't tell you how I do it."
+Not one bang. He looked almost disappointed.
 
-He told me anyway.
+When I unzipped them, my Hokas were white. Clean down in the mesh, clean along the sole, cleaner than the machine had ever gotten them on its own.
 
-He went into the back and came out with a padded bag. He unzipped it and showed me the inside. Soft fibers, more than a thousand of them.
+Grandpa pressed the heel again. Still soft. The damage was done. "But they've got a good while left in them," he said, "now that you've stopped beating them up."
 
-"One shoe in each bag. Zip it. Normal wash, cold water, your regular detergent. When the drum turns, all these fibers scrub the shoe from every side at once. Down in the mesh, around the sole, places no brush gets to. And the padding means the shoe never touches the drum."
+The bags are called Kaliteas. Grandpa made me order a set for him too. He wears white New Balance. "Don't tell anybody I'm vain," he said.
 
-"Where do I get those?"
+I still wash my Hokas in the machine every couple of weeks. I just can't hear them anymore.
 
-"I don't sell them. Little company in Kentucky."
-
-He spelled the name while I typed it into my phone. K-A-L-I-T-E-A-S.
-
-I drove home instead of to the running store. The $180 stayed in my purse. I ordered the bags that night.
-
-That Sunday I zipped my Hokas in and put them in with my towels. I sat at the kitchen table waiting for the banging. It never came.
-
-When the cycle finished, I opened the first bag on top of the dryer and called my husband in from the garage, because I needed a witness.
-
-White. The soles too. Even that dark ring around the edge.
-
-Tuesday at my walking group, my friend Linda looked down and said, "You finally got new ones."
-
-"Same pair," I said.
-
-Last week I took Walt a coffee. He looked at my feet before he said hello. Then he gave me a little nod, the same one he used to give my mother.
-
-Before you spend $180 on the same pair again, give yours one wash in this. You might find out, like I did, that there was never anything wrong with them.
+If you can hear your shoes from the next room, my grandpa would tell you to turn it off. Then do this.
 
 👉 https://try.kaliteas.com/li1
 
 P.S. Kaliteas is a small company in Kentucky. They have a sale on right now, with free shipping.
 
-P.P.S. You get 60 days to try it. If your shoes don't come out clean, you get every penny back.
+P.P.S. You get 60 days to try them. If your shoes don't come out clean, you get every penny back.
 
-**3 hook variations** (each one replaces the first line; the native carries on from "I wear my white Hokas almost every day."):
+**3 hook variations** (each one replaces the first line; the native carries on from "I've always washed my white Hokas in the machine."):
 
-1. **Self-check:** Before you throw out your dirty white Hokas, turn them over. If you can still see the tread, they're not worn out. They're dirty. A shoe repairman taught me that the day I almost spent $180 on a new pair.
-2. **How she was raised:** My mother never threw out a pair of shoes without asking the shoe repairman first. I forgot that, and it almost cost me $180.
-3. **Insider secret:** People pay the shoe repairman in my town $20 a pair to clean their sneakers. The day I told him I was throwing out my white Hokas, he showed me how he does it.
+1. **The hack:** My grandpa's hack for washing Hokas in the machine takes ten seconds, and it saved my $180 shoes.
+2. **The washing machine box:** My grandpa ran a shoe store for 44 years. In the back room he kept a box of "defective" returns. My grandmother called it the washing machine box.
+3. **The sound:** If you can hear your shoes banging in the washer from the next room, my grandpa says turn it off. He sold shoes for 44 years.
 
 ---
 
