@@ -1,6 +1,6 @@
 # Kaliteas: CS Test Project, Native Ads
 
-Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men.
+Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. At the end there's a bank of 10 more first lines per native, for testing.
 
 ---
 
@@ -44,6 +44,10 @@ He knows me.
 
 That was the hack. Two things, one shoe at a time.
 
+I went and got the mesh bag I use for my delicates and held it up.
+
+He looked at it like I'd handed him a hairnet. "That keeps your socks from wandering off. It doesn't scrub anything, and that drum goes right through it."
+
 That night I went looking for something that did both, and I found a padded bag made for exactly this. The inside is lined with over a thousand soft fibers that scrub the shoe as the drum turns. The outside is thick padding for the drum to hit instead of the shoe. One shoe per bag.
 
 When the bags came, I handed one to Grandpa before I'd even opened the other. He turned it inside out. Ran his fingers through the fibers. Squeezed the padding between his thumb and finger.
@@ -66,7 +70,7 @@ If you can hear your shoes from the next room, my grandpa would tell you to turn
 
 👉 https://try.kaliteas.com/li1
 
-P.S. Kaliteas is a small company in Kentucky. They have a sale on right now, with free shipping.
+P.S. Kaliteas is a small company in Kentucky. Their sale is why Grandpa got a set too, and it's still on, with free shipping.
 
 P.P.S. They give you 60 days. If your shoes don't come out clean, they refund you in full.
 
@@ -126,6 +130,8 @@ The bags are lined with soft fibers, more than a thousand of them. You put one s
 
 They're called Kaliteas. I ordered them that night.
 
+I didn't expect much. My kitchen drawer is full of gadgets that were supposed to make things easier on my hands.
+
 The next Saturday I bagged each shoe, zipped them shut, and set them in the machine with my towels. That was all my hands had to do. Then I made my coffee and turned on the radio, like I used to.
 
 No banging. When the cycle was done, I opened the first bag on top of the dryer. They were white. Really white, even down in the mesh, where I never could reach, even when my hands were good.
@@ -140,7 +146,7 @@ If your hands won't let you scrub anymore, stop scrubbing. Let the machine do it
 
 👉 https://try.kaliteas.com/li1
 
-P.S. Kaliteas is a small company in Kentucky. They have a sale on right now, with free shipping.
+P.S. The only thing my hands have to do now is pull a zipper. Kaliteas is a small company in Kentucky, and they have a sale on right now, with free shipping.
 
 P.P.S. They give you 60 days. If your shoes don't come out clean, they refund you in full.
 
@@ -226,6 +232,8 @@ Tuesday at my walking group, my friend Linda looked down and said, "You finally 
 
 "Same pair," I said.
 
+They aren't perfect. There's a scuff on the left toe that no washing is getting out. But they're white, and Walt says there are plenty of miles left in them.
+
 The $180 went back in the bank.
 
 My mother never threw out a pair of shoes without asking the shoe man first. I'm going to start doing what she did.
@@ -234,7 +242,7 @@ Before you spend $180 on the same pair again, give yours one wash in this. You m
 
 👉 https://try.kaliteas.com/li1
 
-P.S. Kaliteas is a small company in Kentucky. They have a sale on right now, with free shipping.
+P.S. Walt's test, if you're not sure about yours: turn one over. If you can still see the tread, they're not worn out. Kaliteas is a small company in Kentucky, and they have a sale on right now, with free shipping.
 
 P.P.S. They give you 60 days. If your shoes don't come out clean, they refund you in full.
 
@@ -286,9 +294,11 @@ I tried the pillowcase trick. Still banged. Still came out grey, because nothing
 
 My walking buddy Ray is the one who set me straight. His white shoes always looked new. I figured he was buying a pair a month. Turns out he'd been washing his in padded bags.
 
-I looked one over the way I'd look over any part. It's built to do two jobs at once, which is exactly what the problem needs. The inside is lined with over a thousand soft fibers. When the drum turns, those fibers work over every inch of the shoe, so the machine does the scrubbing instead of you. The outside is thick padding, so the steel never gets to the shoe. And with the fibers doing the work, cold water is enough. No heat on the glue.
+My first thought was gimmick. Then I looked one over the way I'd look over any part. It's built to do two jobs at once, which is exactly what the problem needs. The inside is lined with over a thousand soft fibers. When the drum turns, those fibers work over every inch of the shoe, so the machine does the scrubbing instead of you. The outside is thick padding, so the steel never gets to the shoe. And with the fibers doing the work, cold water is enough. No heat on the glue.
 
 They're called Kaliteas. Small outfit in Kentucky.
+
+The pair on my workbench was past saving. No bag puts glue back. So I bought pair number four and told my wife it was the last.
 
 First load, I stood in the laundry room and listened. Nothing. Not one bang.
 
@@ -313,3 +323,61 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 1. **Workbench:** I cut my Hokas in half on my workbench to prove the factory cut corners. My wife ended the investigation in one sentence.
 2. **Side-by-side test:** Same shoe, bought the same day. One pair fell apart in four months. The other still looks new a year later. The difference wasn't the factory.
 3. **The belief:** If you think they just don't make shoes like they used to, I'm with you. I'd have bet my pension on it. I'd have lost.
+
+---
+
+## First-line bank (for testing)
+
+A native lives or dies on its first line, so it's worth writing 10 to 20 and testing the strongest. Here are 10 more for each native, each a different kind of opener. Any of them can replace the native's first line; the story carries on as written.
+
+### Native 1: The grandpa hack
+
+1. **Bold statement:** My 91-year-old grandpa made me stop my washing machine halfway through a cycle. He was right.
+2. **Specific moment:** My grandpa pulled one dripping Hoka out of my washer, pressed the heel with his thumb, and said, "Yours is mush."
+3. **Confession:** I'd been wrecking my own Hokas for two years, and it took my 91-year-old grandpa about ten seconds to figure out how.
+4. **Doesn't add up yet:** My grandpa sold shoes for 44 years, and the first thing he told me about my $180 Hokas was to keep washing them in the machine.
+5. **Controversial take:** Everyone says never put your sneakers in the washing machine. My grandpa, who sold shoes for 44 years, says that's wrong.
+6. **Tension:** I knew the washing machine wasn't gentle on my Hokas. I didn't know it was turning the heels to mush.
+7. **Claim that needs explaining:** There's a sound a washing machine makes that a shoe man can hear from the next room. My grandpa heard it from the living room.
+8. **Specific experience:** When my shoes start thumping in the washer, I turn up the TV. My grandpa turned off the machine.
+9. **Confession:** My 91-year-old grandpa supervised my laundry from a kitchen chair, and I've never been so embarrassed or so grateful.
+10. **Specific moment:** My grandpa was a week out of knee surgery when he got out of his chair faster than I'd seen in years. My washing machine did that.
+
+### Native 2: Scrubbing hurts
+
+1. **Confession:** I was too proud to tell anyone that scrubbing my shoes made my hands burn for the rest of the day.
+2. **Doesn't add up yet:** My hand therapist told me to stop cleaning my shoes. They've never been whiter.
+3. **Specific moment:** At lunch with my friends last spring, I caught myself tucking my feet under the chair so nobody would see my shoes.
+4. **Tension:** For 40 years I scrubbed my white shoes every Saturday. Then my thumbs quit, and I had to choose between my hands and my shoes.
+5. **Bold statement:** According to my hand therapist, the worst job I could give my hands was the one I'd done every Saturday for 40 years.
+6. **Claim that needs explaining:** Grey shoes were the first thing my arthritis took from me. I got them back without lifting a brush.
+7. **Confession:** My husband used to say I was the only woman in Ohio who ironed her shoelaces. Last year I let my white shoes go grey.
+8. **Controversial take:** I think a lot of women my age have quietly stopped wearing their white shoes, and it isn't because they stopped caring.
+9. **Specific moment:** I could hold an old toothbrush for two minutes before my knuckles started to burn. That was the end of 40 years of Saturday mornings.
+10. **Social proof:** Three ladies in my water aerobics class ordered the same thing I did after I told them why my shoes were white again.
+
+### Native 3: Walt the shoe repairman
+
+1. **Specific moment:** I walked out of the shoe repair shop with one white Hoka, one grey Hoka, and $180 still in my purse.
+2. **Bold statement:** I had $180 in my purse and a pair of "worn out" Hokas on my feet. A shoe man with 50 years at the bench stopped me with three words.
+3. **Doesn't add up yet:** I spent an hour in a diner while a shoe repairman fixed my Hokas without touching a single stitch.
+4. **Confession:** I almost threw out a perfectly good pair of $180 Hokas because I didn't know the difference between worn out and dirty.
+5. **Tension:** My Hokas looked so finished that I'd stopped looking down on my walks. Turns out there was nothing wrong with them.
+6. **Claim that needs explaining:** There's a ten-second test that tells you whether your sneakers are worn out or just dirty. A shoe repairman showed me.
+7. **Specific experience:** If your white Hokas have a dark ring around the sole that nothing takes off, don't throw them out yet.
+8. **Controversial take:** A shoe repairman with 50 years at the bench told me most people throw out their sneakers too early. He proved it on mine.
+9. **Specific moment:** The shoe repairman on Main Street told me not to buy new Hokas, then took one of mine into the back for an hour.
+10. **Nostalgia:** The same little shoe repair shop that fixed my school shoes just saved me $180.
+
+### Native 4: The machinist
+
+1. **Doesn't add up yet:** I cut a $170 pair of Hokas in half to prove a point. I proved the opposite.
+2. **Tension:** I had a complaint email to a shoe company half written when my wife asked me one question.
+3. **Bold statement:** I was a machinist for 38 years. It took my wife about ten seconds to solve a problem I'd blamed on a shoe factory.
+4. **Claim that needs explaining:** The best-looking pair of shoes I own is the one I never wash.
+5. **Confession:** I owe a shoe company an apology. I never sent the email, but I owe it.
+6. **Tension:** Three pairs of Hokas in one year, at $170 a pair. I was ready to blame everybody but myself.
+7. **Bold statement:** I was ready to swear off Hokas for good. Turns out the problem was in my laundry room.
+8. **Controversial take:** Shoe companies get blamed for a lot of things that happen in a washing machine.
+9. **Specific experience:** If you wash your walking shoes with your work jeans on hot, read this before you buy another pair.
+10. **Machinist's logic:** When two identical parts wear out differently, a machinist looks for the one thing that's different. With my Hokas, it took about ten seconds to find.

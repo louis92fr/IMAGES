@@ -196,11 +196,11 @@ Rules to keep, not lines to reuse:
 | 9. Hand-scrubbing ruled out | "You? You won't." | The whole story | A carpet and a toothbrush | Not at the sink with a toothbrush |
 | 10. Two jobs, explained once | Yes | Yes | Yes | Yes |
 | 11. Recommender gains nothing | Grandpa | The therapist | Walt gives away his $20 job | His buddy Ray |
-| 12. Bag after halfway, name late | 61% / 91% | 60% / 73% | 70% / 87% | 68% / 81% |
+| 12. Bag after halfway, name late | 64% / 91% | 58% / 71% | 67% / 84% | 65% / 78% |
 | 13. Routine unchanged | Yes | Yes | Yes | Yes |
 | 14. Money anchored to the shoe | A $180 pair | A $160 pair | $180 back in the bank | $170 and an angry email |
 | 15. Ends on a person | Grandpa orders his own | Her water aerobics friends | Linda, and her mother | His wife |
-| 16. Length, reading level | 611 words, grade 3 | 701, grade 3 | 795, grade 3 | 694, grade 3 |
+| 16. Length, reading level | 655 words, grade 3 | 722, grade 3 | 826, grade 3 | 727, grade 3 |
 
 Two rules are bent on purpose. In Native 2 the main first line leads with her hands instead of the shoe, because the hands are the new angle; hook 1 names Hokas, so the test can show which one wins. Native 2 also has no expert touching the shoe, because the proof is her own hands.
 
