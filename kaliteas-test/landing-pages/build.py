@@ -46,6 +46,10 @@ def build(name, out):
     keys = sorted(set(re.findall(r'data-scene="([a-z0-9-]+)"', html)))
     photos += '\nwindow.SCENES = {\n' + ',\n'.join(
         f'  "{k}": "data:image/jpeg;base64,{b64(SRC / "photos" / "scenes" / f"{k}.jpg")}"' for k in keys) + '\n};'
+    # Customers' own photos from their reviews on kaliteas.com
+    rkeys = sorted(set(re.findall(r'photo: "([a-z0-9-]+)"', html)))
+    photos += '\nwindow.REVIEW_PHOTOS = {\n' + ',\n'.join(
+        f'  "{k}": "data:image/jpeg;base64,{b64(SRC / "photos" / "reviews" / f"{k}.jpg")}"' for k in rkeys) + '\n};'
     for key, val in (('/*{{CSS}}*/', css), ('/*{{JS}}*/', js), ('/*{{PHOTOS}}*/', photos)):
         assert html.count(key) == 1, (name, key)
         html = html.replace(key, val)

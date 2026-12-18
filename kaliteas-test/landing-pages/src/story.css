@@ -149,6 +149,8 @@ html.rm .mk path{stroke-dashoffset:0}
 .stat{border:1.5px solid var(--accent);border-radius:40px;padding:8px 14px;width:fit-content;background:#0E1A2480;letter-spacing:.06em;font-weight:700;margin-bottom:14px}
 .rail{display:flex;gap:3.3cqw;touch-action:pan-y pinch-zoom}
 .review{flex:0 0 100%;min-width:0;display:flex;flex-direction:column;background:#F6F1E9;color:#221C1D;border-radius:4cqw;padding:5cqw;min-height:clamp(240px,66cqw,330px)}
+.review .shot{margin:-5cqw -5cqw 4cqw;aspect-ratio:16/10;overflow:hidden;border-radius:4cqw 4cqw 0 0;background:#E7E0D5}
+.review .shot img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
 .review .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .review .stars{color:#B45309;font:clamp(17px,4.6cqw,22px)/1 Arial,sans-serif;letter-spacing:2px;white-space:nowrap}
 .review blockquote{margin:4cqw 0 5cqw;color:#2A2425;font:400 clamp(16px,4.2cqw,18px)/1.55 var(--sans)}

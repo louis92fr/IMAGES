@@ -387,7 +387,9 @@ function initReviews() {
     const n = Number(r.stars);
     const stars = n > 0 ? `<span class="stars" aria-label="${n} out of 5 stars">${'★'.repeat(Math.round(n))}</span>` : ph('STARS');
     const name = filled(r.name) ? esc(r.name) : '';
+    const pics = window.REVIEW_PHOTOS || {}, pic = filled(r.photo) ? (pics[r.photo] || (/^https?:|^data:/.test(r.photo) ? r.photo : '')) : '';
     return `<article class="review" aria-roledescription="slide" aria-label="Review ${i + 1} of ${list.length}">
+      ${pic ? `<div class="shot"><img src="${esc(pic)}" alt="${esc((filled(r.name) ? r.name : 'The customer') + '’s photo of the shoes')}" draggable="false"></div>` : ''}
       <div class="top">${stars}</div>
       <blockquote>${filled(r.text) ? '“' + esc(r.text) + '”' : ph('REAL CUSTOMER REVIEW, WORD FOR WORD')}</blockquote>
       <div class="who"><span class="initial" aria-hidden="true">${name ? esc(name.trim()[0]) : '?'}</span><span><b>${name || ph('NAME AS KALITEAS SHOWS IT')}</b>${filled(r.detail) ? `<small>${esc(r.detail)}</small>` : ''}</span></div>

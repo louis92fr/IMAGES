@@ -34,7 +34,7 @@ Anything Kaliteas hasn't confirmed shows as a yellow `[PLACEHOLDER]`. To fill th
 - `checkoutUrl`: the product page link (the buy button uses it)
 - `saleText`: the current sale line (the badge on the offer screen)
 - `bundles`: each option's contents, price and link
-- `ratingSummary` and `reviews`: real reviews only, word for word
+- `ratingSummary` and `reviews`: done. These are real reviews from kaliteas.com, word for word, with the customers' own photos (in `src/photos/reviews/`). Jan W.'s review is cut after "a pair of free new shoes!", marked with "…"
 - `dryingInstructions`, `sizes`, `returnDetails`
 - `images.logo`: a link to the Kaliteas logo (empty shows the word "Kaliteas")
 

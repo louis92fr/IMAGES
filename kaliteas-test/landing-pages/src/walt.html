@@ -162,11 +162,12 @@ const CONFIG = {
     { label: "3 sets", contents: "", price: "", url: "" }
   ],
   defaultBundle: 0,                      // which bundle starts selected (0 = first)
-  ratingSummary: "",                     // Kaliteas's real star rating and review count
-  reviews: [                             // real reviews only, word for word. stars: a number, or "" for none
-    { text: "", name: "", detail: "", stars: "" },
-    { text: "", name: "", detail: "", stars: "" },
-    { text: "", name: "", detail: "", stars: "" }
+  ratingSummary: "★★★★★ 2,179 reviews",   // Kaliteas's real star rating and review count
+  reviews: [                             // real reviews from kaliteas.com, word for word. photo: a file in src/photos/reviews/
+    { text: "I am so excited about these bags. This brand new pair of Sketchers has sat in my closet for months after walking outdoors in the quarry with them I scrubbed them but could not get them cleaned. So they were the first to go in the bag. I actually had to wash them twice but what an amazing difference. I felt like had been treated to a pair of free new shoes! …", name: "Jan W.", detail: "Verified · 12/17/2026", stars: 5 },
+    { text: "Fabulous product! This WAY exceeded my expectations and I have already used them twice. I love my all white sneakers, and they seriously look like new after use. Don’t walk - RUN and buy!", name: "Melonie S.", detail: "Verified · 9/2/2026", stars: 5, photo: "melonie" },
+    { text: "It works!! Wow, I was skeptical at first about buying this product, but I knew I had to give it a try. So, I used it for the first time on my On Cloud shoes, which I had worn while hiking on a very dusty trail in Yosemite. I was blown away by the results! My shoes look and smell brand new. I highly, highly recommend this product.", name: "Yasmin B.", detail: "Verified · 9/20/2025", stars: 5 },
+    { text: "Great product! Ok- this product exceeded my expectations!! My son’s shoes were awful- they look almost brand new!", name: "Anna", detail: "Verified · 9/20/2025", stars: 5, photo: "anna" }
   ],
   images: { before: "", after: "", logo: "" }, // empty before/after = the photo from Kaliteas's own ad
   bagColor: "#3F3F46",

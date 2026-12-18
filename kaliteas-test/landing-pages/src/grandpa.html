@@ -163,11 +163,12 @@ const CONFIG = {
     { label: "3 sets", contents: "", price: "", url: "" }
   ],
   defaultBundle: 0,                      // which bundle starts selected (0 = first)
-  ratingSummary: "",                     // Kaliteas's real star rating and review count
-  reviews: [                             // real reviews only, word for word. stars: a number, or "" for none
-    { text: "", name: "", detail: "", stars: "" },
-    { text: "", name: "", detail: "", stars: "" },
-    { text: "", name: "", detail: "", stars: "" }
+  ratingSummary: "★★★★★ 2,179 reviews",   // Kaliteas's real star rating and review count
+  reviews: [                             // real reviews from kaliteas.com, word for word. photo: a file in src/photos/reviews/
+    { text: "Fabulous product! This WAY exceeded my expectations and I have already used them twice. I love my all white sneakers, and they seriously look like new after use. Don’t walk - RUN and buy!", name: "Melonie S.", detail: "Verified · 9/2/2026", stars: 5, photo: "melonie" },
+    { text: "I was very skeptical, And then I saw the results. WOW!!", name: "Rhoda P.", detail: "Verified · 9/4/2026", stars: 5, photo: "rhoda" },
+    { text: "Great product! Ok- this product exceeded my expectations!! My son’s shoes were awful- they look almost brand new!", name: "Anna", detail: "Verified · 9/20/2025", stars: 5, photo: "anna" },
+    { text: "I was impressed with how clean my shoes were after using the Kalitas!", name: "Connie S.", detail: "Verified · 12/7/2026", stars: 5, photo: "connie" }
   ],
   images: { before: "", after: "", logo: "" }, // empty before/after = the photo from Kaliteas's own ad
   bagColor: "#3F3F46",
