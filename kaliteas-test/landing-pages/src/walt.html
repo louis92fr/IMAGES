@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kaliteas: Walt's test (concept)</title>
+<meta name="description" content="Your Hokas aren't worn out. They're just dirty. Concept landing page for Kaliteas.">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/*{{CSS}}*/
+/* ---- Walt page only ---- */
+.btn-line{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:12px 20px;border-radius:12px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);font:700 19px/1.2 var(--sans);cursor:pointer}
+.btn-line:hover{background:var(--warm)}
+.btn-line[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-hover)}
+.flip{perspective:900px;margin:0 0 14px}
+.flip-card{position:relative;aspect-ratio:16/9;transform-style:preserve-3d;transition:transform .7s var(--ease)}
+.flip-card.over{transform:rotateX(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--warm);border-radius:14px;display:grid;place-items:center;padding:8px}
+.face svg{width:100%;height:100%}
+.face.back{transform:rotateX(180deg)}
+.tread-q{margin-top:18px;opacity:0;transform:translateY(10px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.tread-q.show{opacity:1;transform:none}
+.tread-q h3{font-size:22px;margin:0 0 12px}
+.answers{display:grid;gap:10px}
+@media (min-width:600px){.answers{grid-template-columns:1fr 1fr}}
+.result:empty{display:none}
+.result{margin-top:16px;background:var(--accent-soft);border-radius:14px;padding:18px;animation:fadeUp .45s var(--ease) both}
+.result p{font-weight:700;font-size:20px;margin:0 0 14px}
+.result .cta{margin-top:0}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* Carpet cross-section */
+.dot{fill:#6E6052;transform-box:fill-box;transform-origin:center}
+.brush,.fbr{display:none}
+.m-brush .brush,.m-bag .fbr{display:inline}
+.play.m-brush .brush{animation:sweep .6s ease-in-out 3 alternate both,fadeBrush .4s 1.9s both}
+@keyframes sweep{from{transform:translateX(-110px)}to{transform:translateX(140px)}}
+@keyframes fadeBrush{to{opacity:0}}
+.play.m-brush .dot.top{animation:dirtOut .35s ease-out both;animation-delay:calc(var(--i) * .2s + .15s)}
+.play.m-bag .dot.top{animation:dirtOut .35s ease-out both;animation-delay:calc(var(--i) * .12s + .8s)}
+.play.m-bag .dot.deep{animation:dirtOut .35s ease-out both;animation-delay:calc(var(--i) * .15s + 1.9s)}
+@keyframes dirtOut{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(.4)}}
+.fbr .strand{fill:none;stroke:var(--bag);stroke-width:3.5;stroke-linecap:round;opacity:.9;transform-box:fill-box;transform-origin:50% 0}
+.play.m-bag .fbr .drop-in{animation:strandIn .7s var(--ease) both}
+.play.m-bag .fbr .strand{animation:strandSway 1s ease-in-out .7s 3}
+@keyframes strandIn{from{transform:translateY(-150px)}to{transform:none}}
+@keyframes strandSway{0%,100%{transform:rotate(0)}25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+.st-brush .dot.top,.st-bag .dot{opacity:0}
+/* Price bars */
+.bars{margin-top:24px;display:grid;gap:18px}
+.bar-label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:18px;line-height:1.35;margin-bottom:8px}
+.bar-label strong{font-size:22px;white-space:nowrap}
+.bar-track{height:30px;background:transparent}
+.bar{height:30px;border-radius:8px;background:#A8A29E;transform-origin:left center}
+.bar.b2{background:var(--accent)}
+.bar.ph-bar{background:transparent;border:2px dashed #A16207}
+html.js .bars:not(.in) .bar{transform:scaleX(0)}
+.bars.in .bar{transition:transform .9s var(--ease)}
+.bars.in .bar.b2{transition-delay:.3s}
+</style>
+</head>
+<body>
+<div class="trust">Free shipping · 60-day money-back guarantee · <span data-cfg="saleText" data-ph="SALE TEXT"></span></div>
+<header class="site"><div class="inner"><a class="logo" href="#top" aria-label="Kaliteas, back to top"></a></div></header>
+
+<main id="top">
+
+<!-- 1. Hero -->
+<section class="hero" id="hero" aria-labelledby="h-hero">
+  <div class="wide hero-grid">
+    <div class="hero-copy">
+      <p class="label">Walt's test</p>
+      <h1 id="h-hero">Your Hokas aren't worn out. They're just dirty.</h1>
+      <p class="lede">Before you spend $180 on the same pair again, give yours one wash in this.</p>
+    </div>
+    <div>
+      <div class="ba" data-ba>
+        <div class="ba-layer ba-after"></div>
+        <div class="ba-layer ba-before"></div>
+        <span class="ba-tag l">Before</span>
+        <span class="ba-tag r">After one wash</span>
+        <div class="ba-line" aria-hidden="true"></div>
+        <div class="ba-handle" role="slider" tabindex="0" aria-label="Before and after: drag or use the arrow keys to compare the same shoe before and after one wash" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span data-icon="arrows"></span><span class="ba-hint" aria-hidden="true">Drag</span></div>
+      </div>
+      <p class="caption">Same shoe, same morning. One wash apart.</p>
+    </div>
+    <div class="hero-after">
+      <div class="cta"><a class="btn" id="hero-cta" data-cta href="https://kaliteas.com">Get the bags</a><p class="under">Free shipping · 60-day money-back guarantee</p></div>
+      <ul class="facts">
+        <li><span class="ic" data-icon="fibers"></span>1,000+ soft fibers inside</li>
+        <li><span class="ic" data-icon="pad"></span>Thick padding outside</li>
+        <li><span class="ic" data-icon="one"></span>One shoe per bag</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Walt's test -->
+<section id="test" aria-labelledby="h-test">
+  <div class="wrap">
+    <h2 id="h-test" class="rv">Worn out, or just dirty? Walt's ten-second test.</h2>
+    <p class="rv">Turn one of your shoes over. If you can still see the tread, it isn't worn out.</p>
+    <div class="fig">
+      <div class="flip"><div class="flip-card" id="flip">
+        <div class="face front" role="img" aria-label="A dirty white running shoe, seen from the side."></div>
+        <div class="face back" role="img" aria-label="The bottom of the same shoe. The tread grooves are still clearly visible, a little worn at the heel."></div>
+      </div></div>
+      <button type="button" class="btn-line" id="flip-btn" aria-controls="flip">Turn it over</button>
+      <div class="tread-q" id="tread-q" hidden>
+        <h3>Can you still see the tread on yours?</h3>
+        <div class="answers">
+          <button type="button" class="btn-line" data-answer="yes" aria-pressed="false">Yes, I can see it</button>
+          <button type="button" class="btn-line" data-answer="no" aria-pressed="false">No, it's worn smooth</button>
+        </div>
+        <div class="result" id="tread-result" aria-live="polite"></div>
+      </div>
+    </div>
+    <p class="note rv">Walt checks two more things. He squeezes the heel: it should feel firm. And he runs a thumbnail along the edge where the sole meets the top: it should be tight all the way around.</p>
+  </div>
+</section>
+
+<!-- 3. Why scrubbing fails -->
+<section id="carpet" aria-labelledby="h-carpet">
+  <div class="wrap">
+    <h2 id="h-carpet" class="rv">“That mesh is a carpet.”</h2>
+    <p class="rv">The dirt is down in the weave. A brush only scrubs the top. Inside the bag, over 1,000 soft fibers press into the mesh from every side at once while the drum turns.</p>
+    <div class="fig" id="mesh">
+      <div class="seg anim-only" role="group" aria-label="Show the cleaning method">
+        <button type="button" data-mode="brush" aria-pressed="true">Toothbrush</button>
+        <button type="button" data-mode="bag" aria-pressed="false">Kaliteas bag</button>
+      </div>
+      <div class="mesh-anim anim-only"></div>
+      <p class="fig-caption anim-only" aria-live="polite"></p>
+      <button type="button" class="replay anim-only">Play again</button>
+      <div class="static-pair"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Why the washer wrecks them -->
+<section id="washer" aria-labelledby="h-washer">
+  <div class="wrap">
+    <h2 id="h-washer" class="rv">And why the washer on its own wrecks them.</h2>
+    <figure class="quote rv">
+      <blockquote>“Most of those came apart in a washing machine. An hour of slamming into a steel drum. Keep that up and you really will need new ones.”</blockquote>
+      <figcaption>Walt, pointing at his shelf of sneakers waiting for glue</figcaption>
+    </figure>
+    <div class="fig" id="drum">
+      <div class="seg anim-only" role="group" aria-label="Show the drum">
+        <button type="button" data-mode="without" aria-pressed="true">Without the bag</button>
+        <button type="button" data-mode="with" aria-pressed="false">With the bag</button>
+      </div>
+      <div class="drum-anim anim-only"></div>
+      <p class="fig-caption anim-only" aria-live="polite"></p>
+      <button type="button" class="replay anim-only">Play again</button>
+      <div class="static-pair"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Three steps -->
+<section id="steps" aria-labelledby="h-steps">
+  <div class="wrap">
+    <h2 id="h-steps" class="rv">One shoe per bag. Zip it. Regular wash.</h2>
+    <figure class="quote rv">
+      <blockquote>“One shoe in each bag. Zip it. Normal wash, cold water, your regular detergent.”</blockquote>
+      <figcaption>Walt</figcaption>
+    </figure>
+    <ol class="steps">
+      <li data-step="1" class="rv"><div class="art"></div><p><strong>Step 1</strong>Put one shoe in each bag.</p></li>
+      <li data-step="2" class="rv"><div class="art"></div><p><strong>Step 2</strong>Zip it shut.</p></li>
+      <li data-step="3" class="rv"><div class="art"></div><p><strong>Step 3</strong>Wash with your regular load. Cold water is enough.</p></li>
+    </ol>
+    <p class="note">Drying: <span data-cfg="dryingInstructions" data-ph="DRYING INSTRUCTIONS"></span></p>
+  </div>
+</section>
+
+<!-- 6. The $180 -->
+<section id="money" aria-labelledby="h-money">
+  <div class="wrap">
+    <h2 id="h-money" class="rv">The $180 went back in the bank.</h2>
+    <div class="bars" id="bars">
+      <div><div class="bar-label"><span>A new pair of Hokas (what she almost spent)</span><strong>$180</strong></div><div class="bar-track"><div class="bar b1"></div></div></div>
+      <div><div class="bar-label"><span>A set of Kaliteas bags</span><strong id="price1"></strong></div><div class="bar-track"><div class="bar b2"></div></div></div>
+    </div>
+    <p class="rv" style="margin-top:24px">If one wash shows there was nothing wrong with them, that's a new pair you don't have to buy. And the bags keep working on every pair after.</p>
+  </div>
+</section>
+
+<!-- 7. Reviews -->
+<section id="reviews" aria-labelledby="h-rev">
+  <div class="wide">
+    <h2 id="h-rev" class="rv">“You finally got new ones.” “Same pair.”</h2>
+    <p class="rv">What other Kaliteas customers say:</p>
+    <p class="rating rv" data-rating></p>
+    <div class="reviews" data-reviews></div>
+  </div>
+</section>
+
+<!-- 8. Offer -->
+<section id="offer" aria-labelledby="h-offer" data-hide-sticky>
+  <div class="wrap">
+    <h2 id="h-offer" class="rv">One set for your Hokas. One for the pair you gave up on.</h2>
+    <p class="rv">She ordered two sets: one for her Hokas, and one for her husband's white golf shoes, which he'd quietly stopped wearing.</p>
+    <fieldset class="bundles" data-bundles><legend class="sr">Choose a bundle</legend></fieldset>
+    <div class="cta"><a class="btn" data-cta="bundle" href="https://kaliteas.com">Get the bags</a>
+      <p class="under">Free shipping · 60-day money-back guarantee · <span data-cfg="saleText" data-ph="SALE TEXT"></span></p></div>
+  </div>
+</section>
+
+<!-- 9. Guarantee -->
+<section id="guarantee" aria-labelledby="h-g">
+  <div class="wrap center">
+    <svg class="seal" viewBox="0 0 150 150" role="img" aria-label="60-day money-back guarantee"></svg>
+    <h2 id="h-g" class="rv">Try them for 60 days.</h2>
+    <p class="rv">Wash your shoes in them for up to 60 days. If they don't come out clean, Kaliteas refunds you in full.</p>
+    <p class="rv"><span data-cfg="returnDetails" data-ph="RETURN DETAILS, IF ANY"></span></p>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <h2 id="h-faq" class="rv">Questions</h2>
+    <div class="faq">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a1">How do I know if mine are worn out or just dirty?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a1"><div><p>Turn one over. If you can still see the tread, the heel feels firm and the sole is tight along the edge, they're dirty, not worn out.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a2">Will it work on my Hokas or On Clouds?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a2"><div><p>Yes. The bags work with sneakers like Hokas and On Clouds. <span data-cfg="sizes" data-ph="WHICH SHOE SIZES FIT"></span></p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a3">Do I need hot water?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a3"><div><p>No. Cold water is enough. The fibers do the scrubbing, so you don't need the heat.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a4">Why one shoe per bag?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a4"><div><p>So each shoe gets scrubbed on every side, and the two don't kick each other around the drum.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a5">Will it fix a scuff or a tear?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a5"><div><p>No. It cleans dirt. It won't fix a scuff, a tear or a sole that's coming loose.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a6">Can they go in the dryer?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a6"><div><p><span data-cfg="dryingInstructions" data-ph="DRYING INSTRUCTIONS"></span></p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a7">What if my shoes don't come out clean?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a7"><div><p>You have 60 days. If they don't come out clean, Kaliteas refunds you in full.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a8">Who makes them?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a8"><div><p>Kaliteas, a small company in Kentucky.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Closing -->
+<section class="closing" id="closing" aria-labelledby="h-close">
+  <div class="wrap center">
+    <h2 id="h-close" class="sr">One last thing</h2>
+    <p class="big rv">“My mother never threw out a pair of shoes without asking the shoe man first.”</p>
+    <p class="rv">Before you spend $180 on the same pair again, give yours one wash in this.</p>
+    <div class="cta" data-hide-sticky><a class="btn" data-cta href="https://kaliteas.com">Get the bags</a><p class="under">Free shipping · 60-day money-back guarantee</p></div>
+    <p class="ps rv">P.S. Walt's test, if you're not sure about yours: turn one over. If you can still see the tread, they're not worn out.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><p>Concept page for Kaliteas, made for a creative strategy test project. Not a live store page.</p></footer>
+
+<div class="sticky" aria-hidden="true"><p class="t">Free shipping · 60-day guarantee</p><a class="btn" data-cta href="https://kaliteas.com" tabindex="-1">Get the bags</a></div>
+
+<script>
+/* ======================================================================
+   CONFIG: everything Kaliteas still has to fill in.
+   Leave a value empty ("") and the page shows a yellow [PLACEHOLDER].
+   ====================================================================== */
+const CONFIG = {
+  checkoutUrl: "https://kaliteas.com",   // the product page link
+  saleText: "",                          // the current sale line
+  bundles: [                             // label, what's inside, price, link (empty link = checkoutUrl)
+    { label: "1 set",  contents: "", price: "", url: "" },
+    { label: "2 sets", contents: "", price: "", url: "" },
+    { label: "3 sets", contents: "", price: "", url: "" }
+  ],
+  defaultBundle: 0,                      // which bundle starts selected (0 = first)
+  ratingSummary: "",                     // Kaliteas's real star rating and review count
+  reviews: [                             // real reviews only, word for word. stars: a number, or "" for none
+    { text: "", name: "", detail: "", stars: "" },
+    { text: "", name: "", detail: "", stars: "" },
+    { text: "", name: "", detail: "", stars: "" }
+  ],
+  images: { before: "", after: "", logo: "" }, // empty before/after = the photo from Kaliteas's own ad
+  bagColor: "#3F3F46",
+  dryingInstructions: "",
+  sizes: "",
+  returnDetails: ""
+};
+/*{{JS}}*/
+
+/* ---------- Walt page only ---------- */
+function soleSVG() {
+  const outline = 'M30 85 C30 52 52 40 84 42 C112 44 132 56 160 54 C196 50 226 30 262 34 C294 38 306 62 306 85 C306 108 294 132 262 136 C226 140 196 120 160 116 C132 114 112 126 84 128 C52 130 30 118 30 85 Z';
+  let grooves = '';
+  for (let x = 44; x < 300; x += 15) grooves += `<path d="M${x} 30 L${x + 11} 85 L${x} 140" fill="none" stroke="#7E766C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return `<svg viewBox="0 0 336 170" aria-hidden="true"><defs><clipPath id="soleClip"><path d="${outline}"/></clipPath></defs>
+    <path d="${outline}" fill="#CFC6B9"/><g clip-path="url(#soleClip)">${grooves}
+    <ellipse cx="66" cy="85" rx="40" ry="36" fill="#DDD6CB" opacity=".55"/>
+    <circle cx="210" cy="70" r="3" fill="#8B7D6B"/><circle cx="150" cy="96" r="2.5" fill="#8B7D6B"/><circle cx="250" cy="104" r="3" fill="#8B7D6B"/></g>
+    <path d="${outline}" fill="none" stroke="${INK}" stroke-width="3"/></svg>`;
+}
+function initTread() {
+  const card = $('#flip'), btn = $('#flip-btn'), q = $('#tread-q'), res = $('#tread-result');
+  $('.face.front', card).innerHTML = `<svg viewBox="0 0 260 140" aria-hidden="true"><g transform="translate(10 10)">${shoe({ dirty: true })}</g></svg>`;
+  $('.face.back', card).innerHTML = soleSVG();
+  btn.addEventListener('click', () => {
+    const over = !card.classList.contains('over');
+    card.classList.toggle('over', over);
+    btn.textContent = over ? 'Turn it back' : 'Turn it over';
+    if (over && q.hidden) { q.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => q.classList.add('show'))); }
+  });
+  const answers = {
+    yes: 'Then they\'re not worn out. They\'re dirty. One wash will show you.',
+    no: 'Then it\'s time for a new pair. Wash the new ones in a bag from day one, so the drum never gets to them.'
+  };
+  $$('[data-answer]', q).forEach(b => b.addEventListener('click', () => {
+    $$('[data-answer]', q).forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+    res.innerHTML = `<p>${answers[b.dataset.answer]}</p><div class="cta"><a class="btn" data-cta href="${esc(filled(CONFIG.checkoutUrl) ? CONFIG.checkoutUrl : 'https://kaliteas.com')}">Get the bags</a></div>`;
+  }));
+}
+function meshSVG(extraClass) {
+  let loops = '', top = '', deep = '', strands = '';
+  const xs = []; for (let i = 0; i < 13; i++) xs.push(18 + i * 22);
+  xs.forEach(x => { loops += `<path d="M${x} 152 C${x} 100 ${x + 14} 100 ${x + 14} 152" fill="none" stroke="#CFC8BE" stroke-width="7" stroke-linecap="round"/>`; });
+  [0, 2, 3, 5, 7, 8, 10, 12].forEach((i, k) => { top += `<circle class="dot top" style="--i:${k}" cx="${xs[i] + 7}" cy="104" r="5.5"/>`; });
+  [0, 1, 3, 4, 6, 8, 9, 11].forEach((i, k) => { deep += `<circle class="dot deep" style="--i:${k}" cx="${xs[i] + 18}" cy="141" r="5.5"/>`; });
+  [1, 3, 4, 6, 8, 10, 11].forEach((i, k) => {
+    const gx = xs[i] + 18, lean = [-26, 18, -12, 24, -20, 10, -16][k];
+    strands += `<path class="strand" d="M${gx + lean} -4 C${gx + lean * 0.6 - 8} 40 ${gx + 8} 96 ${gx} 140"/>`;
+  });
+  const brush = `<g class="brush"><rect x="0" y="62" width="122" height="12" rx="6" fill="#64748B"/><rect x="118" y="56" width="54" height="20" rx="6" fill="#475569"/>
+    ${Array.from({ length: 10 }, (_, k) => `<path d="M${123 + k * 5} 76 L${123 + k * 5} 100" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>`).join('')}</g>`;
+  return `<svg viewBox="0 44 320 126" class="${extraClass || ''}" aria-hidden="true">
+    <rect x="8" y="150" width="304" height="13" rx="5" fill="#A8A29E"/>${loops}${deep}${top}
+    ${brush}<g class="fbr"><g class="drop-in">${strands}</g></g></svg>`;
+}
+function initMesh() {
+  const fig = $('#mesh'), anim = $('.mesh-anim', fig), cap = $('.fig-caption', fig), replay = $('.replay', fig), btns = $$('.seg button', fig);
+  const caps = { brush: 'Only the top gets clean.', bag: 'Clean down in the mesh.' };
+  const staticSvg = (mode) => meshSVG(mode === 'brush' ? 'm-brush st-brush' : 'm-bag st-bag');
+  $('.static-pair', fig).innerHTML =
+    `<figure role="img" aria-label="Toothbrush: the dirt on top of the mesh is gone, the dirt deep in the weave is still there.">${staticSvg('brush')}<figcaption>Toothbrush: ${caps.brush}</figcaption></figure>` +
+    `<figure role="img" aria-label="Kaliteas bag: fibers reach down into the weave and all the dirt is gone.">${staticSvg('bag')}<figcaption>Kaliteas bag: ${caps.bag}</figcaption></figure>`;
+  if (RM) return;
+  anim.innerHTML = meshSVG('m-brush');
+  const svg = $('svg', anim);
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', 'Animation: a close-up of shoe mesh. A toothbrush only cleans the dirt on top. Then the bag\'s fibers reach down into the weave and clean all of it.');
+  watch(fig);
+  const tl = Timeline(fig);
+  const set = m => {
+    svg.classList.remove('m-brush', 'm-bag', 'play'); void svg.getBoundingClientRect();
+    svg.classList.add('m-' + m, 'play'); cap.classList.remove('show'); cap.textContent = '';
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
+  };
+  const say = m => () => { cap.textContent = caps[m]; cap.classList.add('show'); };
+  const done = () => replay.classList.add('show');
+  const runAll = () => { replay.classList.remove('show'); set('brush'); tl.play([{ ms: 2300, fn: say('brush') }, { ms: 3300, fn: () => set('bag') }, { ms: 6900, fn: say('bag') }, { ms: 7000, fn: done }]); };
+  const runOne = m => { replay.classList.remove('show'); set(m); tl.play([{ ms: m === 'brush' ? 2300 : 3600, fn: say(m) }, { ms: m === 'brush' ? 2400 : 3700, fn: done }]); };
+  btns.forEach(b => b.addEventListener('click', () => runOne(b.dataset.mode)));
+  replay.addEventListener('click', runAll);
+  svg.classList.remove('play');
+  onSeen(fig, runAll);
+}
+function initBars() {
+  const bars = $('#bars'), b2 = $('.bar.b2', bars), label = $('#price1');
+  $('.bar.b1', bars).style.width = '100%';
+  const price = (CONFIG.bundles && CONFIG.bundles[0] && CONFIG.bundles[0].price) || '';
+  label.innerHTML = show(price, 'PRICE OF 1 SET');
+  const n = parseFloat(String(price).replace(/[^0-9.]/g, ''));
+  if (n > 0) b2.style.width = clamp((n / 180) * 100, 8, 100) + '%';
+  else { b2.style.width = '25%'; b2.classList.add('ph-bar'); }
+  if (RM) return bars.classList.add('in');
+  onSeen(bars, () => bars.classList.add('in'));
+}
+document.addEventListener('DOMContentLoaded', () => {
+  initCommon();
+  initTread();
+  initMesh();
+  initDrum($('#drum'), { without: "That's how a good pair ends up on Walt's shelf.", with: 'The drum hits the padding, not the shoe.' });
+  initBars();
+});
+</script>
+<script>/*{{PHOTOS}}*/</script>
+</body>
+</html>
