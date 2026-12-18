@@ -1,214 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Kaliteas: Grandpa's washing machine hack (concept)</title>
-<meta name="description" content="Keep washing your Hokas in the machine. Just do this first. Concept landing page for Kaliteas.">
-<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Grandpa's washing machine hack | Kaliteas concept page</title>
 <style>
 /*{{CSS}}*/
 /* ---- Grandpa page only ---- */
-.fib{stroke:#B3ACA3;stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%}
-.play .fib{animation:sway 1.2s ease-in-out 3;animation-delay:calc(var(--i) * -.06s)}
-@keyframes sway{0%,100%{transform:rotate(0)}25%{transform:rotate(8deg)}75%{transform:rotate(-8deg)}}
-.dirt{fill:#8B7D6B;opacity:0}
-html.js .art-fibers:not(.play) .dirt{opacity:1}
-.art-fibers.play .dirt{animation:dirtOut .45s ease-out both;animation-delay:calc(var(--i) * .25s + .2s)}
-@keyframes dirtOut{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(.4)}}
-.dirt{transform-box:fill-box;transform-origin:center}
-.pad{transform-box:view-box;transform-origin:40px 100px}
-.art-pad.play .pad{animation:squash 1.2s var(--ease) 3}
-.art-pad.play .wall{animation:knock 1.2s var(--ease) 3}
-@keyframes knock{0%{transform:translateX(0)}35%{transform:translateX(-12px)}50%{transform:translateX(-30px)}68%{transform:translateX(-12px)}100%{transform:translateX(0)}}
-@keyframes squash{0%,35%{transform:scaleX(1)}50%{transform:scaleX(.915)}66%{transform:scaleX(1.02)}80%,100%{transform:scaleX(1)}}
-html.js .art-two:not(.play) .drop{opacity:0;transform:translateY(-24px)}
-.art-two.play .drop{animation:drop .5s var(--ease) both}
-.art-two.play .drop.b2{animation-delay:.15s}
-@keyframes drop{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:none}}
+#reviews{padding-top:min(78cqw,40svh)}
+#reviews .photo{height:min(130cqw,64svh)}
 </style>
 </head>
 <body>
-<div class="trust">Free shipping · 60-day money-back guarantee · <span data-cfg="saleText" data-ph="SALE TEXT"></span></div>
-<header class="site"><div class="inner"><a class="logo" href="#top" aria-label="Kaliteas, back to top"></a></div></header>
+<main>
+  <header>
+    <nav>
+      <button id="back" class="pillbtn" type="button" aria-label="Back" hidden>←</button>
+      <div class="logo"></div>
+      <button id="skip" class="pillbtn" type="button">Skip to offer</button>
+    </nav>
+    <div class="progress" role="img" aria-label="Step 1 of 7"></div>
+  </header>
 
-<main id="top">
+  <!-- 1. Picks up the ad: same headline, same grandpa -->
+  <section id="hack" tabindex="-1" aria-labelledby="h-hack">
+    <div class="photo" data-visual="wipe"></div>
+    <div class="copy">
+      <h1 id="h-hack">Keep washing your Hokas in the machine. Just do <em>this</em> first.</h1>
+      <p>Grandpa sold shoes for 44 years. He says a sneaker in the washer needs two things, and most of us give it neither.</p>
+      <strong>Here's his hack, and the bag that does it for you.</strong>
+      <a class="next" href="#banging">What's the hack? <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-<!-- 1. Hero -->
-<section class="hero" id="hero" aria-labelledby="h-hero">
-  <div class="wide hero-grid">
-    <div class="hero-copy">
-      <p class="label">Grandpa's washing machine hack</p>
-      <h1 id="h-hero">Keep washing your Hokas in the machine. Just do this first.</h1>
-      <p class="lede">Grandpa's rule, from 44 years of selling shoes: a shoe in the wash needs two things. Something scrubbing it, and something keeping it off the drum. One Kaliteas bag does both.</p>
+  <!-- 2. The problem: the banging -->
+  <section id="banging" tabindex="-1" aria-labelledby="h-banging" hidden>
+    <div class="stage" data-visual="drum" data-mode="without" data-pill-without="In the washer, no bag"
+      data-cap-without="That's what an hour of banging does to a heel."
+      data-label="Animation: a white sneaker tumbles in a washing machine drum and slams into the steel wall. With each hit, the heel caves in a little more."></div>
+    <div class="copy">
+      <h2 id="h-banging">That banging is your shoes taking a <em>beating</em>.</h2>
+      <p>For about an hour, every time the drum turns, your shoe slams into steel. That's what folds the heel and lifts the sole at the toe.</p>
+      <strong>Grandpa's test: if you can hear your shoes from the next room, turn it off.</strong>
+      <a class="next" href="#two-things">So how should I wash them? <span class="arr" aria-hidden="true">→</span></a>
     </div>
-    <div class="ba" data-ba>
-      <div class="ba-layer ba-after"></div>
-      <div class="ba-layer ba-before"></div>
-      <span class="ba-tag l">Before</span>
-      <span class="ba-tag r">After one wash in the bag</span>
-      <div class="ba-line" aria-hidden="true"></div>
-      <div class="ba-handle" role="slider" tabindex="0" aria-label="Before and after: drag or use the arrow keys to compare the same shoe before and after one wash in the bag" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span data-icon="arrows"></span><span class="ba-hint" aria-hidden="true">Drag</span></div>
-    </div>
-    <div class="hero-after">
-      <div class="cta"><a class="btn" id="hero-cta" data-cta href="https://kaliteas.com">Get the bags</a><p class="under">Free shipping · 60-day money-back guarantee</p></div>
-      <ul class="facts">
-        <li><span class="ic" data-icon="fibers"></span>1,000+ soft fibers inside</li>
-        <li><span class="ic" data-icon="pad"></span>Thick padding outside</li>
-        <li><span class="ic" data-icon="one"></span>One shoe per bag</li>
-      </ul>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- 2. The banging -->
-<section id="banging" aria-labelledby="h-bang">
-  <div class="wrap">
-    <h2 id="h-bang" class="rv">That banging is your shoes taking a beating.</h2>
-    <p class="rv">For about an hour, every time the drum turns, your shoe slams into steel. That's what folds the heel and lifts the sole at the toe. You can't see it happening. You can hear it.</p>
-    <div class="fig" id="drum">
-      <div class="seg anim-only" role="group" aria-label="Show the drum">
-        <button type="button" data-mode="without" aria-pressed="true">Without the bag</button>
-        <button type="button" data-mode="with" aria-pressed="false">With the bag</button>
+  <!-- 3. The hack, and the bag that does it -->
+  <section id="two-things" tabindex="-1" aria-labelledby="h-two" hidden>
+    <div class="stage" data-visual="drum" data-mode="with" data-pill-with="In a Kaliteas bag" data-cap-with="Not one bang."
+      data-label="Animation: the same sneaker, zipped inside a padded bag, tumbles in the drum. The padding takes every hit and the shoe keeps its shape."></div>
+    <div class="copy">
+      <h2 id="h-two">Two things, one shoe at a <em>time</em>.</h2>
+      <p>Grandpa's rule: a shoe in the wash needs something scrubbing it, and something keeping it off the drum.</p>
+      <strong>One Kaliteas bag does both.</strong>
+      <div class="cards">
+        <div><span data-icon="fibers"></span><b>1,000+ soft fibers</b>Scrub every side at once</div>
+        <div><span data-icon="pad"></span><b>Thick padding</b>The drum hits it, not the shoe</div>
+        <div><span data-icon="one"></span><b>One shoe per bag</b>So they don't kick each other</div>
+        <div><span data-icon="cold"></span><b>Cold water is enough</b>With your regular detergent</div>
       </div>
-      <div class="drum-anim anim-only"></div>
-      <p class="fig-caption anim-only" aria-live="polite"></p>
-      <button type="button" class="replay anim-only">Play again</button>
-      <div class="static-pair"></div>
+      <a class="next" href="#why-not">Why not a mesh bag? <span class="arr" aria-hidden="true">→</span></a>
     </div>
-    <p class="note rv">Grandpa's test: if you can hear your shoes from the next room, turn it off.</p>
-  </div>
-</section>
+  </section>
 
-<!-- 3. Two things -->
-<section id="two-things" aria-labelledby="h-two">
-  <div class="wide">
-    <div class="wrap" style="padding:0"><h2 id="h-two" class="rv">Two things, one shoe at a time.</h2></div>
-    <div class="cards three">
-      <article class="card rv">
-        <div class="art art-fibers" role="img" aria-label="Inside the open bag, soft fibers line every wall around the shoe. As they move, the dirt on the shoe disappears."></div>
-        <h3><span class="num">1</span>Something scrubbing it</h3>
-        <p>Over 1,000 soft fibers line the inside. As the drum turns, they work the dirt out from every side at once: down in the mesh, along the sole, places a brush never reaches.</p>
-      </article>
-      <article class="card rv">
-        <div class="art art-pad" role="img" aria-label="A piece of the drum wall knocks the side of the bag. The thick padding squashes and springs back. The shoe inside doesn't move."></div>
-        <h3><span class="num">2</span>Something keeping it off the drum</h3>
-        <p>Thick padding on the outside takes every hit, so the shoe never touches steel. No banging, and nothing gets bent out of shape.</p>
-      </article>
-      <article class="card rv">
-        <div class="art art-two" role="img" aria-label="Two closed bags side by side, one shoe in each."></div>
-        <h3><span class="num">3</span>One shoe per bag</h3>
-        <p>So each shoe gets scrubbed on every side, and the two don't kick each other to pieces.</p>
-      </article>
+  <!-- 4. The cheap alternatives -->
+  <section id="why-not" tabindex="-1" aria-labelledby="h-why" hidden>
+    <div class="stage" data-visual="fibers" data-pill="Inside the bag"></div>
+    <div class="copy">
+      <h2 id="h-why">Why not a mesh bag, a pillowcase or a <em>toothbrush</em>?</h2>
+      <table class="cmp" id="cmp">
+        <caption class="sr">How a toothbrush, a mesh laundry bag, a pillowcase and a Kaliteas bag compare</caption>
+        <colgroup><col class="rowh"><col class="alt"><col class="alt"><col class="alt"><col class="kc"></colgroup>
+        <thead><tr><td></td><th scope="col">Tooth&shy;brush</th><th scope="col">Mesh bag</th><th scope="col">Pillow&shy;case</th><th scope="col" class="k">Kaliteas</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Scrubs the shoe for you</th><td data-mk="no"></td><td data-mk="no"></td><td data-mk="no"></td><td class="k" data-mk="yes"></td></tr>
+          <tr><th scope="row">Pads the shoe against the drum</th><td data-mk="na"></td><td data-mk="no"></td><td data-mk="no"></td><td class="k" data-mk="yes"></td></tr>
+          <tr><th scope="row">Your hands do nothing</th><td data-mk="no"></td><td data-mk="yes"></td><td data-mk="yes"></td><td class="k" data-mk="yes"></td></tr>
+        </tbody>
+      </table>
+      <figure class="quote">
+        <blockquote>“That keeps your socks from wandering off. It doesn't scrub anything, and that drum goes right through it.”</blockquote>
+        <figcaption>Grandpa, on the mesh bag</figcaption>
+      </figure>
+      <a class="next" href="#wash-day">How do I use them? <span class="arr" aria-hidden="true">→</span></a>
     </div>
-    <figure class="pull rv">
-      <blockquote>“That's it. That's what I meant.”</blockquote>
-      <figcaption>Grandpa, the first time he turned the bag inside out</figcaption>
-    </figure>
-  </div>
-</section>
+  </section>
 
-<!-- 4. Comparison -->
-<section id="compare" aria-labelledby="h-cmp">
-  <div class="wrap">
-    <h2 id="h-cmp" class="rv">Why not a mesh bag, a pillowcase or a toothbrush?</h2>
-    <table class="cmp" id="cmp">
-      <caption class="sr">How a toothbrush, a mesh laundry bag, a pillowcase and a Kaliteas bag compare</caption>
-      <colgroup><col class="rowh"><col class="alt"><col class="alt"><col class="alt"><col class="kc"></colgroup>
-      <thead><tr><td></td><th scope="col">Tooth&shy;brush</th><th scope="col">Mesh bag</th><th scope="col">Pillow&shy;case</th><th scope="col" class="k">Kaliteas</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Scrubs the shoe for you</th><td data-mk="no"></td><td data-mk="no"></td><td data-mk="no"></td><td class="k" data-mk="yes"></td></tr>
-        <tr><th scope="row">Pads the shoe against the drum</th><td data-mk="na"></td><td data-mk="no"></td><td data-mk="no"></td><td class="k" data-mk="yes"></td></tr>
-        <tr><th scope="row">Your hands do nothing</th><td data-mk="no"></td><td data-mk="yes"></td><td data-mk="yes"></td><td class="k" data-mk="yes"></td></tr>
-      </tbody>
-    </table>
-    <figure class="quote rv">
-      <blockquote>“That keeps your socks from wandering off. It doesn't scrub anything, and that drum goes right through it.”</blockquote>
-      <figcaption>Grandpa, on the mesh bag</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- 5. Three steps -->
-<section id="steps" aria-labelledby="h-steps">
-  <div class="wrap">
-    <h2 id="h-steps" class="rv">Three steps. Same machine, same detergent.</h2>
-    <ol class="steps">
-      <li data-step="1" class="rv"><div class="art"></div><p><strong>Step 1</strong>Put one shoe in each bag.</p></li>
-      <li data-step="2" class="rv"><div class="art"></div><p><strong>Step 2</strong>Zip it shut.</p></li>
-      <li data-step="3" class="rv"><div class="art"></div><p><strong>Step 3</strong>Wash with your regular load. Cold water is enough.</p></li>
-    </ol>
-    <p class="note">Drying: <span data-cfg="dryingInstructions" data-ph="DRYING INSTRUCTIONS"></span></p>
-  </div>
-</section>
-
-<!-- 6. Reviews -->
-<section id="reviews" aria-labelledby="h-rev">
-  <div class="wide">
-    <h2 id="h-rev" class="rv">Grandpa's not the only one.</h2>
-    <p class="rating rv" data-rating></p>
-    <div class="reviews" data-reviews></div>
-  </div>
-</section>
-
-<!-- 7. Offer -->
-<section id="offer" aria-labelledby="h-offer" data-hide-sticky>
-  <div class="wrap">
-    <h2 id="h-offer" class="rv">One set for every pair you wash.</h2>
-    <p class="rv">Grandpa ended up with a set for his white New Balance. If there's more than one pair of white sneakers in your house, get a set for each.</p>
-    <fieldset class="bundles" data-bundles><legend class="sr">Choose a bundle</legend></fieldset>
-    <div class="cta"><a class="btn" data-cta="bundle" href="https://kaliteas.com">Get the bags</a>
-      <p class="under">Free shipping · 60-day money-back guarantee · <span data-cfg="saleText" data-ph="SALE TEXT"></span></p></div>
-  </div>
-</section>
-
-<!-- 8. Guarantee -->
-<section id="guarantee" aria-labelledby="h-g">
-  <div class="wrap center">
-    <svg class="seal" viewBox="0 0 150 150" role="img" aria-label="60-day money-back guarantee"></svg>
-    <h2 id="h-g" class="rv">Try them for 60 days.</h2>
-    <p class="rv">Wash your shoes in them for up to 60 days. If they don't come out clean, Kaliteas refunds you in full.</p>
-    <p class="rv"><span data-cfg="returnDetails" data-ph="RETURN DETAILS, IF ANY"></span></p>
-  </div>
-</section>
-
-<!-- 9. FAQ -->
-<section id="faq" aria-labelledby="h-faq">
-  <div class="wrap">
-    <h2 id="h-faq" class="rv">Questions</h2>
-    <div class="faq">
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a1">Will it work on my Hokas or On Clouds?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a1"><div><p>Yes. The bags work with sneakers like Hokas and On Clouds. <span data-cfg="sizes" data-ph="WHICH SHOE SIZES FIT"></span></p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a2">Do I need hot water?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a2"><div><p>No. Cold water is enough. The fibers do the scrubbing, so you don't need the heat.</p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a3">Why one shoe per bag?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a3"><div><p>So each shoe gets scrubbed on every side, and the two don't kick each other around the drum.</p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a4">What detergent should I use?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a4"><div><p>Your regular detergent.</p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a5">Can they go in the dryer?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a5"><div><p><span data-cfg="dryingInstructions" data-ph="DRYING INSTRUCTIONS"></span></p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a6">Will it fix a soft heel or a sole that's coming loose?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a6"><div><p>No. Nothing undoes damage that's already done. The bag stops the banging that causes it, and gets your shoes clean.</p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a7">What if my shoes don't come out clean?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a7"><div><p>You have 60 days. If they don't come out clean, Kaliteas refunds you in full.</p></div></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="a8">Who makes them?<span class="pm" aria-hidden="true"></span></button><div class="faq-a" id="a8"><div><p>Kaliteas, a small company in Kentucky.</p></div></div></div>
+  <!-- 5. How to use them -->
+  <section id="wash-day" tabindex="-1" aria-labelledby="h-wash" hidden>
+    <div class="stage" data-visual="zip" data-steps="One shoe in each bag|Zip it shut|Regular wash, cold water"></div>
+    <div class="copy">
+      <h2 id="h-wash">Three steps. Same machine, same <em>detergent</em>.</h2>
+      <div class="line">
+        <div class="step"><span class="label">Step 1</span><b>Put one shoe in each bag</b><p>So every side gets scrubbed.</p></div>
+        <div class="step"><span class="label">Step 2</span><b>Zip it shut</b></div>
+        <div class="step"><span class="label">Step 3</span><b>Wash with your regular load</b><p>Cold water is enough. Listen: no banging.</p></div>
+        <div class="step"><span class="label">After</span><b>Drying</b><p data-cfg="dryingInstructions" data-ph="HOW TO DRY THEM, FROM KALITEAS"></p></div>
+      </div>
+      <small>The bag cleans your shoes and stops the banging. It won't undo a heel that has already gone soft.</small>
+      <a class="next" href="#reviews">Does it really work? <span class="arr" aria-hidden="true">→</span></a>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 10. Closing -->
-<section class="closing" id="closing" aria-labelledby="h-close">
-  <div class="wrap center">
-    <h2 id="h-close" class="sr">One last thing</h2>
-    <p class="big rv">“My Hokas still go in the machine. I just can't hear them anymore.”</p>
-    <div class="cta" data-hide-sticky><a class="btn" data-cta href="https://kaliteas.com">Get the bags</a><p class="under">Free shipping · 60-day money-back guarantee</p></div>
-    <p class="ps rv">P.S. If you can hear your shoes from the next room, Grandpa would tell you to turn it off. Then do this.</p>
-  </div>
-</section>
+  <!-- 6. Proof from more people -->
+  <section id="reviews" tabindex="-1" aria-labelledby="h-reviews" hidden>
+    <div class="photo" data-visual="photo" data-which="after"></div>
+    <div class="copy">
+      <div class="stat" data-rating></div>
+      <h2 id="h-reviews">Grandpa's not the <em>only</em> one.</h2>
+      <div class="rail" role="group" aria-label="Customer reviews"></div>
+      <div class="dots"></div>
+      <a class="next" href="#offer">Show me the offer <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <!-- 7. The offer -->
+  <section id="offer" tabindex="-1" aria-labelledby="h-offer" hidden>
+    <div class="stage" data-visual="bags" data-pill="One shoe per bag"></div>
+    <div class="copy">
+      <div class="badge" data-cfg="saleText" data-ph="CURRENT SALE LINE"></div>
+      <h2 id="h-offer">One set for every <em>pair</em> you wash.</h2>
+      <p>Grandpa ended up with a set for his white New Balance. If there's more than one pair of white sneakers in your house, get a set for each.</p>
+      <fieldset class="bundle-pick"><legend>Choose your bundle</legend><div data-bundles class="bundles"></div></fieldset>
+      <a class="next" data-cta="bundle" href="https://kaliteas.com">Get my bags <span class="arr" aria-hidden="true">→</span></a>
+      <ul class="checks">
+        <li><b>60-day money-back guarantee.</b> If your shoes don't come out clean, Kaliteas refunds you in full.</li>
+        <li><b>Free shipping</b></li>
+        <li>Made by Kaliteas, a small company in Kentucky</li>
+      </ul>
+      <p class="lastline">“My Hokas still go in the machine. I just can't hear them anymore.”</p>
+      <p class="ps"><b>P.S.</b> If you can hear your shoes from the next room, Grandpa would tell you to turn it off. Then do this.</p>
+      <div class="faq">
+        <h3>Questions</h3>
+        <details><summary>Will it work on my Hokas or On Clouds?</summary><p>Yes. The bags work with sneakers like Hokas and On Clouds. <span data-cfg="sizes" data-ph="SIZES THE BAG FITS"></span></p></details>
+        <details><summary>Do I need hot water?</summary><p>No. Cold water is enough. The fibers do the scrubbing, so you don't need the heat.</p></details>
+        <details><summary>Can they go in the dryer?</summary><p data-cfg="dryingInstructions" data-ph="HOW TO DRY THEM, FROM KALITEAS"></p></details>
+        <details><summary>Will it fix a soft heel or a sole that's coming loose?</summary><p>No. Nothing undoes damage that's already done. The bag stops the banging that causes it, and gets your shoes clean.</p></details>
+        <details><summary>What if my shoes don't come out clean?</summary><p>You have 60 days. If they don't come out clean, Kaliteas refunds you in full. <span data-cfg="returnDetails" data-ph="HOW RETURNS WORK"></span></p></details>
+        <details><summary>Who makes them?</summary><p>Kaliteas, a small company in Kentucky.</p></details>
+      </div>
+      <footer>Concept page for Kaliteas, made for a creative strategy test project. Not a live store page.</footer>
+    </div>
+  </section>
 </main>
-
-<footer class="foot"><p>Concept page for Kaliteas, made for a creative strategy test project. Not a live store page.</p></footer>
-
-<div class="sticky" aria-hidden="true"><p class="t">Free shipping · 60-day guarantee</p><a class="btn" data-cta href="https://kaliteas.com" tabindex="-1">Get the bags</a></div>
 
 <script>
 /* ======================================================================
-   CONFIG: everything Kaliteas still has to fill in.
-   Leave a value empty ("") and the page shows a yellow [PLACEHOLDER].
+   FILL THESE IN with Kaliteas's real details. Anything left empty shows
+   as a yellow [PLACEHOLDER] on the page. Never invent reviews or prices.
    ====================================================================== */
 const CONFIG = {
   checkoutUrl: "https://kaliteas.com",   // the product page link
@@ -232,61 +173,7 @@ const CONFIG = {
   returnDetails: ""
 };
 /*{{JS}}*/
-
-/* ---------- Grandpa page only ---------- */
-function fibersArt() {
-  const X = 30, Y = 34, W = 260, H = 136, R = 42; let fibs = '', i = 0;
-  const add = (x, y, deg) => { fibs += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg.toFixed(1)})"><line class="fib" style="--i:${i++}" x1="0" y1="0" x2="0" y2="-17"/></g>`; };
-  for (let x = X + R; x <= X + W - R; x += 16) { add(x, Y, 180); add(x, Y + H, 0); }
-  for (let y = Y + R; y <= Y + H - R; y += 16) { add(X, y, 90); add(X + W, y, -90); }
-  [[X + R, Y + R, 180, 270], [X + W - R, Y + R, 270, 360], [X + W - R, Y + H - R, 0, 90], [X + R, Y + H - R, 90, 180]].forEach(([cx, cy, a0, a1]) => {
-    for (let a = a0 + 22; a < a1; a += 23) { const r = (a * Math.PI) / 180; add(cx + R * Math.cos(r), cy + R * Math.sin(r), a - 90); }
-  });
-  const dots = [[92, 118], [120, 128], [150, 131], [182, 129], [214, 121], [236, 110], [110, 100], [140, 104], [170, 108], [200, 100], [132, 88], [86, 101]];
-  return `<svg viewBox="0 0 320 200" aria-hidden="true"><rect class="bagfill" x="14" y="18" width="292" height="168" rx="56"/>
-    <rect x="${X}" y="${Y}" width="${W}" height="${H}" rx="${R}" fill="#F1EFEC"/>${fibs}
-    <g transform="translate(62 53) scale(.82)">${shoe()}</g>${dots.map((d, k) => `<circle class="dirt" style="--i:${k}" cx="${d[0]}" cy="${d[1]}" r="4.5"/>`).join('')}</svg>`;
-}
-function padArt() {
-  let holes = ''; for (let y = 24; y < 190; y += 20) holes += `<circle cx="284" cy="${y}" r="4" fill="#C4BEB6"/>`;
-  return `<svg viewBox="0 0 320 200" aria-hidden="true"><g class="pad"><rect class="bagfill" x="40" y="30" width="210" height="140" rx="46"/>
-    <path d="M92 36 C86 80 98 120 92 164 M145 34 C139 80 151 120 145 166 M198 36 C192 80 204 120 198 164" fill="none" class="bagline" stroke-width="2.5"/>
-    <rect x="62" y="52" width="166" height="96" rx="30" fill="#F1EFEC"/></g>
-    <g transform="translate(73 66) scale(.6)">${shoe()}</g>
-    <g class="wall"><rect x="262" y="8" width="44" height="184" rx="6" fill="#DEDAD4" stroke="#A8A29E" stroke-width="2.5"/>${holes}</g></svg>`;
-}
-function twoArt() {
-  return `<svg viewBox="0 0 320 200" aria-hidden="true"><g class="drop b1"><g transform="translate(96 104)">${bag(120, 104, { shoeIcon: true })}</g></g>
-    <g class="drop b2"><g transform="translate(224 104)">${bag(120, 104, { shoeIcon: true })}</g></g></svg>`;
-}
-function initCompare() {
-  const t = $('#cmp');
-  const glyph = { yes: 'M6 15.5 L12.5 22 L24 9', no: 'M9 9 L21 21 M21 9 L9 21', na: 'M9 15 L21 15' };
-  const words = { yes: 'Yes', no: 'No', na: 'Not used in the machine' };
-  $$('[data-mk]', t).forEach(td => { const k = td.dataset.mk; td.innerHTML = `<svg class="mk ${k}" viewBox="0 0 30 30" aria-hidden="true"><path d="${glyph[k]}"/></svg><span class="sr">${words[k]}</span>`; });
-  const rows = $$('tbody tr', t);
-  const all = () => { $$('.mk', t).forEach(m => m.classList.add('on')); t.classList.add('k-in'); };
-  if (RM) return all();
-  onSeen(t, () => {
-    let d = 0;
-    for (let c = 1; c <= 4; c++) rows.forEach(r => { const m = $('.mk', r.children[c]); setTimeout(() => m.classList.add('on'), d); d += 150; });
-    setTimeout(() => t.classList.add('k-in'), d + 100);
-  });
-}
-function initGrandpa() {
-  const arts = { '.art-fibers': fibersArt, '.art-pad': padArt, '.art-two': twoArt };
-  Object.entries(arts).forEach(([sel, fn]) => {
-    const el = $(sel); el.innerHTML = fn();
-    if (RM) return el.classList.add('play');
-    watch(el); onSeen(el, () => el.classList.add('play'));
-  });
-  initCompare();
-}
-document.addEventListener('DOMContentLoaded', () => {
-  initCommon();
-  initDrum($('#drum'), { without: "That's what an hour of banging does to a heel.", with: 'Not one bang.' });
-  initGrandpa();
-});
+document.addEventListener('DOMContentLoaded', () => initStory());
 </script>
 <script>/*{{PHOTOS}}*/</script>
 </body>

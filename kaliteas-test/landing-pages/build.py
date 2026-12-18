@@ -2,7 +2,8 @@
 
 Run:  python3 build.py
 Writes kaliteas-grandpa.html and kaliteas-walt.html next to this file.
-Each output file is self-contained: CSS, JavaScript and the two hero photos are inlined.
+Each output file is self-contained: fonts, CSS, JavaScript and the before/after
+photos are inlined, so the page works offline and can be sent as one file.
 """
 import base64
 import pathlib
@@ -10,19 +11,34 @@ import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 SRC = HERE / 'src'
 
+FONTS = [  # (family, weight, style, file) — Fraunces and Poppins, SIL Open Font License
+    ('Fraunces', 700, 'normal', 'fraunces-latin-700-normal.woff2'),
+    ('Fraunces', 600, 'italic', 'fraunces-latin-600-italic.woff2'),
+    ('Poppins', 400, 'normal', 'poppins-latin-400-normal.woff2'),
+    ('Poppins', 600, 'normal', 'poppins-latin-600-normal.woff2'),
+    ('Poppins', 700, 'normal', 'poppins-latin-700-normal.woff2'),
+]
 
-def data_uri(path):
-    return 'data:image/jpeg;base64,' + base64.b64encode(path.read_bytes()).decode()
+
+def b64(path):
+    return base64.b64encode(path.read_bytes()).decode()
+
+
+def font_faces():
+    return '\n'.join(
+        f"@font-face{{font-family:'{fam}';font-weight:{w};font-style:{st};font-display:swap;"
+        f"src:url(data:font/woff2;base64,{b64(SRC / 'fonts' / f)}) format('woff2')}}"
+        for fam, w, st, f in FONTS)
 
 
 def build(name, out):
     html = (SRC / f'{name}.html').read_text(encoding='utf-8')
-    css = (SRC / 'shared.css').read_text(encoding='utf-8')
-    js = (SRC / 'shared.js').read_text(encoding='utf-8')
+    css = (SRC / 'story.css').read_text(encoding='utf-8').replace('/*{{FONTS}}*/', font_faces())
+    js = (SRC / 'story.js').read_text(encoding='utf-8')
     photos = (
         '/* Before/after photo from Kaliteas\'s own ad, used when CONFIG.images is empty. */\n'
-        f'window.AD_PHOTOS = {{ before: "{data_uri(SRC / "photos" / f"{name}-before.jpg")}",\n'
-        f'  after: "{data_uri(SRC / "photos" / f"{name}-after.jpg")}" }};'
+        f'window.AD_PHOTOS = {{ before: "data:image/jpeg;base64,{b64(SRC / "photos" / f"{name}-before.jpg")}",\n'
+        f'  after: "data:image/jpeg;base64,{b64(SRC / "photos" / f"{name}-after.jpg")}" }};'
     )
     for key, val in (('/*{{CSS}}*/', css), ('/*{{JS}}*/', js), ('/*{{PHOTOS}}*/', photos)):
         assert html.count(key) == 1, (name, key)
@@ -32,5 +48,4 @@ def build(name, out):
 
 
 build('grandpa', 'kaliteas-grandpa.html')
-if (SRC / 'walt.html').exists():
-    build('walt', 'kaliteas-walt.html')
+build('walt', 'kaliteas-walt.html')
