@@ -203,6 +203,16 @@ const VISUALS = {
     $('.pic', el).style.setProperty('--pic', `url("${filled(imgs[k]) ? imgs[k] : photos[k]}")`);
     el.setAttribute('aria-hidden', 'true');
   },
+  scene(el) {
+    // A photo of the ad's characters, inlined by build.py as window.SCENES[key]
+    const k = el.dataset.scene, scenes = window.SCENES || {};
+    el.innerHTML = `<div class="pic"></div>`;
+    const pic = $('.pic', el);
+    if (scenes[k]) pic.style.setProperty('--pic', `url("${scenes[k]}")`);
+    if (el.dataset.pos) pic.style.setProperty('--pos', el.dataset.pos);
+    el.setAttribute('role', 'img');
+    el.setAttribute('aria-label', el.dataset.label || '');
+  },
   drum(el) {
     // data-mode: "without", "with", or "both" (one after the other)
     const seq = el.dataset.mode === 'both' ? ['without', 'with'] : [el.dataset.mode];

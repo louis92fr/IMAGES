@@ -2,11 +2,13 @@
 
 Run:  python3 build.py
 Writes kaliteas-grandpa.html and kaliteas-walt.html next to this file.
-Each output file is self-contained: fonts, CSS, JavaScript and the before/after
-photos are inlined, so the page works offline and can be sent as one file.
+Each output file is self-contained: fonts, CSS, JavaScript, the before/after
+photos and the character photos (src/photos/scenes/) are inlined, so the page
+works offline and can be sent as one file.
 """
 import base64
 import pathlib
+import re
 
 HERE = pathlib.Path(__file__).resolve().parent
 SRC = HERE / 'src'
@@ -40,6 +42,10 @@ def build(name, out):
         f'window.AD_PHOTOS = {{ before: "data:image/jpeg;base64,{b64(SRC / "photos" / f"{name}-before.jpg")}",\n'
         f'  after: "data:image/jpeg;base64,{b64(SRC / "photos" / f"{name}-after.jpg")}" }};'
     )
+    # Character photos: one per screen, named by each screen's data-scene
+    keys = sorted(set(re.findall(r'data-scene="([a-z0-9-]+)"', html)))
+    photos += '\nwindow.SCENES = {\n' + ',\n'.join(
+        f'  "{k}": "data:image/jpeg;base64,{b64(SRC / "photos" / "scenes" / f"{k}.jpg")}"' for k in keys) + '\n};'
     for key, val in (('/*{{CSS}}*/', css), ('/*{{JS}}*/', js), ('/*{{PHOTOS}}*/', photos)):
         assert html.count(key) == 1, (name, key)
         html = html.replace(key, val)

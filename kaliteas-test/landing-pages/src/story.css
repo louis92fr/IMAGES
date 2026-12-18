@@ -57,7 +57,7 @@ small,.small{display:block;color:var(--muted);font-size:.8em;line-height:1.5;mar
 .photo{position:absolute;inset:0 0 auto;z-index:-1;overflow:hidden;height:var(--photo,142cqw);
   -webkit-mask-image:linear-gradient(black 0%,black 55%,rgba(0,0,0,.9) 64%,rgba(0,0,0,.4) 82%,transparent 100%);
   mask-image:linear-gradient(black 0%,black 55%,rgba(0,0,0,.9) 64%,rgba(0,0,0,.4) 82%,transparent 100%)}
-.photo .pic{position:absolute;inset:0;background:var(--pic) center 42%/cover no-repeat;animation:zoom 15s ease-out both}
+.photo .pic{position:absolute;inset:0;background:var(--pic) var(--pos,center 42%)/cover no-repeat;animation:zoom 15s ease-out both}
 .photo:after{content:'';position:absolute;inset:0;background:linear-gradient(#081118d9,transparent 24%,transparent 56%,#0E1A2444 72%,#0E1A24aa 96%);pointer-events:none}
 .photo .tag{position:absolute;z-index:2;top:calc(var(--hdr,80px) + 12px);font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:#0E1A24cc;color:var(--cream);border-radius:100px;padding:8px 12px}
 .photo .t-before{left:5%}
