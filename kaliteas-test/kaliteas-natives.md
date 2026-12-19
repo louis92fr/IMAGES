@@ -1,12 +1,16 @@
 # Kaliteas: CS Test Project, Native Ads
 
-Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. At the end there's a bank of 10 more first lines per native, for testing.
+Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. After the natives there's a bank of 10 more first lines per native, for testing, and at the very end, previews of the two landing pages I built to go with Natives 1 and 3.
 
 ---
 
 ## Native 1: Angle A, "The grandpa hack"
 
-**Why this version:** The grandpa hack has brought in more new customers than any of your other natives (555 on $26.6k), and the same story already won as a video at around $345k, so I didn't want to mess with what's working. I kept the core of it: he sold shoes for a living, the banging is what's wrecking them, and she keeps using the machine and just adds the bag. What I changed is the opening scene. He hears the banging from the living room before he even sees the shoes, and pretty much anyone who's ever washed sneakers knows that sound.
+**Why this version:** The grandpa hack has brought in more new customers than any of your other natives (555 on $26.6k), and the same story already won as a video at around $345k, so I didn't want to mess with what's working.
+
+I kept the core of it: he sold shoes for a living, the banging is what's wrecking them, and she keeps using the machine and just adds the bag.
+
+What I changed is the opening scene: he hears the banging from the living room before he even sees the shoes, and pretty much anyone who's ever washed sneakers knows that sound.
 
 **Headline:** Keep Washing Your Hokas in the Machine. Just Do This First. 👟
 
@@ -84,7 +88,9 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 2: New angle, "Scrubbing hurts"
 
-**Why it could work:** Every one of your ads I could find says scrubbing by hand doesn't work. None of them say it hurts. For a lot of people over 55, sore hands are part of everyday life, and "I can't do this anymore" hits a lot harder than "this doesn't work", because it's about staying independent. It also sums up both problems in one line they already know: scrubbing hurts my hands, and the machine hurts my shoes.
+**Why it could work:** Every one of your ads I could find says scrubbing by hand doesn't work.
+
+None of them say it hurts. For a lot of people over 55, sore hands are part of everyday life, and "I can't do this anymore" hits a lot harder than "this doesn't work", because it's about staying independent. It also sums up both problems in one line they already know: scrubbing hurts my hands, and the machine hurts my shoes.
 
 **Headline:** Scrubbing Hurt My Hands. The Machine Hurt My Shoes.
 
@@ -162,7 +168,9 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 3 (bonus): Angle B, "They're not worn out, just dirty"
 
-**Why this version:** Angle B works because an expert talks her out of spending $180 on the same pair again, so I kept that and changed the expert. Walt is a shoe repairman, and his whole job is saving shoes. He also washes one of her shoes while she waits, so she sees the before and after on her own pair, the same picture your ads already use. The "my mother always asked the shoe man first" thread plays on how this generation was raised: you try to fix something before you throw it out.
+**Why this version:** Angle B works because an expert talks her out of spending $180 on the same pair again, so I kept that and changed the expert.
+
+Walt is a shoe repairman, and his whole job is saving shoes. He also washes one of her shoes while she waits, so she sees the before and after on her own pair, the same picture your ads already use. The "my mother always asked the shoe man first" thread plays on how this generation was raised: you try to fix something before you throw it out.
 
 **Headline:** Your Hokas Aren't Worn Out. They're Just Dirty. 👟
 
@@ -256,7 +264,11 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 4 (bonus): New angle, "I blamed the factory"
 
-**Why it could work:** About 1 in 3 of your buyers are men, and most of your ads are written for women. This one is for the guy who wants to know what went wrong before he spends another $170. The whole story is built on something people this age already believe, "they don't make things like they used to", and then turns it around: the shoe was fine, it was the washing machine. The long grandpa ad mentions this in one line ("cheap production from overseas"), but none of your ads build a whole story around it. It's still the angle A problem, just aimed at someone who blames the shoe and has never suspected the machine.
+**Why it could work:** About 1 in 3 of your buyers are men, and most of your ads are written for women.
+
+This one is for the guy who wants to know what went wrong before he spends another $170. The whole story is built on something people this age already believe, "they don't make things like they used to", and then turns it around: the shoe was fine, it was the washing machine.
+
+The long grandpa ad mentions this in one line ("cheap production from overseas"), but none of your ads build a whole story around it. It's still the angle A problem, just aimed at someone who blames the shoe and has never suspected the machine.
 
 **Headline:** I Blamed the Factory. It Was My Washing Machine.
 
@@ -381,3 +393,25 @@ A native lives or dies on its first line, so it's worth writing 10 to 20 and tes
 8. **Controversial take:** Shoe companies get blamed for a lot of things that happen in a washing machine.
 9. **Specific experience:** If you wash your walking shoes with your work jeans on hot, read this before you buy another pair.
 10. **Machinist's logic:** When two identical parts wear out differently, a machinist looks for the one thing that's different. With my Hokas, it took about ten seconds to find.
+
+---
+
+## Landing pages for Native 1 and Native 3
+
+I also built the page each of these two ads would send people to. It picks up the story right where the ad ends, with the same people and the same voice, and then does the things an ad can't: your real reviews, the offer, and a reason to get a set for every pair. I left prices and bundles as yellow placeholders because I didn't want to guess them, and the character photos are AI-made for the concept.
+
+### Grandpa page (follows Native 1)
+
+[![Grandpa page walkthrough](https://lh3.googleusercontent.com/d/1o-dQF7vIM5s00-rtNagUJ3O6WM9GrZg1)](https://drive.google.com/file/d/1QSyNTjTJjSDNPyELD8kKmXpioa4ESA5g/view?usp=sharing)
+
+**[▶ Watch the 1-minute walkthrough](https://drive.google.com/file/d/1QSyNTjTJjSDNPyELD8kKmXpioa4ESA5g/view?usp=sharing)**
+
+![Grandpa page, all 7 screens](landing-pages/previews/preview-grandpa-screens.png)
+
+### Walt page (follows Native 3)
+
+[![Walt page walkthrough](https://lh3.googleusercontent.com/d/14ITjgV-ja8Ccn3RxvJw30xGSQ_Zk1nYP)](https://drive.google.com/file/d/1DfaUDsUN48ZeBAmm9fjeM3-rXiAQTu1u/view?usp=sharing)
+
+**[▶ Watch the 1-minute walkthrough](https://drive.google.com/file/d/1DfaUDsUN48ZeBAmm9fjeM3-rXiAQTu1u/view?usp=sharing)**
+
+![Walt page, all 7 screens](landing-pages/previews/preview-walt-screens.png)
