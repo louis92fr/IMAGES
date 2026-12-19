@@ -6,7 +6,7 @@ Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new
 
 ## Native 1: Angle A, "The grandpa hack"
 
-**Why this version:** The grandpa hack has brought in the most new customers of any Kaliteas native (555 on $26.6k), and the same story first won as a video at about $345k. That is the kind of ad that can take real budget. This version keeps what makes it work: her grandpa sold shoes, the banging is wrecking them, and she keeps the machine and just adds the bag. The scene is new: he hears the banging from the living room before he ever sees the shoes. That sound is the part of the problem every buyer already knows.
+**Why this version:** The grandpa hack has brought in more new customers than any of your other natives (555 on $26.6k), and the same story already won as a video at around $345k, so I didn't want to mess with what's working. I kept the core of it: he sold shoes for a living, the banging is what's wrecking them, and she keeps using the machine and just adds the bag. What I changed is the opening scene. He hears the banging from the living room before he even sees the shoes, and pretty much anyone who's ever washed sneakers knows that sound.
 
 **Headline:** Keep Washing Your Hokas in the Machine. Just Do This First. 👟
 
@@ -84,7 +84,7 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 2: New angle, "Scrubbing hurts"
 
-**Why it could work:** Every Kaliteas native I could find in the ad library says hand-scrubbing doesn't work. None says it hurts. After 55, stiff and sore hands are part of daily life, and "I can't do this anymore" cuts deeper than "this doesn't work" because it's about staying independent, not about shoes. It also reaches people who have given up cleaning their shoes altogether, and it puts both ICP problems into one line they already live: scrubbing hurts my hands, the machine hurts my shoes.
+**Why it could work:** Every one of your ads I could find says scrubbing by hand doesn't work. None of them say it hurts. For a lot of people over 55, sore hands are part of everyday life, and "I can't do this anymore" hits a lot harder than "this doesn't work", because it's about staying independent. It also sums up both problems in one line they already know: scrubbing hurts my hands, and the machine hurts my shoes.
 
 **Headline:** Scrubbing Hurt My Hands. The Machine Hurt My Shoes.
 
@@ -162,7 +162,7 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 3 (bonus): Angle B, "They're not worn out, just dirty"
 
-**Why this version:** It keeps what makes B work: an expert talks her out of spending $180 again. The expert is new, though: a shoe repairman, whose whole trade is saving shoes. And the proof is new: he washes one of her shoes while she waits, so she sees the before and after on her own pair, the same picture the ad runs on. The story also runs a "my mother always asked the shoe man first" thread, which speaks to how this generation was raised: you don't throw things out.
+**Why this version:** Angle B works because an expert talks her out of spending $180 on the same pair again, so I kept that and changed the expert. Walt is a shoe repairman, and his whole job is saving shoes. He also washes one of her shoes while she waits, so she sees the before and after on her own pair, the same picture your ads already use. The "my mother always asked the shoe man first" thread plays on how this generation was raised: you try to fix something before you throw it out.
 
 **Headline:** Your Hokas Aren't Worn Out. They're Just Dirty. 👟
 
@@ -256,7 +256,7 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 ## Native 4 (bonus): New angle, "I blamed the factory"
 
-**Why it could work:** It does two things the current ads don't. It speaks to the 1 in 3 buyers who are men, in a voice built for how many of them buy: find the root cause, don't waste money, show me the proof. And it builds the whole story on a belief this age group already holds, "they don't make things like they used to", then turns it around: the shoe was fine, the washing machine wasn't. The grandpa long ad touches that belief in one line ("cheap production from overseas"); no ad has made it the story. It's still the problem from angle A, but it reaches a reader who blames the shoe and has never suspected the machine.
+**Why it could work:** About 1 in 3 of your buyers are men, and most of your ads are written for women. This one is for the guy who wants to know what went wrong before he spends another $170. The whole story is built on something people this age already believe, "they don't make things like they used to", and then turns it around: the shoe was fine, it was the washing machine. The long grandpa ad mentions this in one line ("cheap production from overseas"), but none of your ads build a whole story around it. It's still the angle A problem, just aimed at someone who blames the shoe and has never suspected the machine.
 
 **Headline:** I Blamed the Factory. It Was My Washing Machine.
 
