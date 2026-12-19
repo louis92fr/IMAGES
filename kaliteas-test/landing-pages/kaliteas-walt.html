@@ -192,7 +192,14 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .bundle.sel .tick svg{opacity:1}
 .bundle .name{font-weight:600;color:#fff;line-height:1.3}
 .bundle .contents{display:block;font-weight:400;color:var(--muted);font-size:.85em}
-.bundle .price{font-weight:700;color:#fff;text-align:right}
+.bundle .price{display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right;white-space:nowrap}
+.bundle .was{font-size:.8em;color:var(--muted);text-decoration-thickness:1.5px}
+.bundle .now{font-weight:700;color:#fff;font-size:1.15em;line-height:1.1}
+.bundle .off{font:700 11.5px/1 var(--sans);letter-spacing:.04em;color:var(--accent);background:#ffb98a1f;border-radius:100px;padding:5px 9px}
+.bundle.sel .off{background:var(--accent);color:var(--on-accent)}
+.bundle.tagged{margin-top:10px;padding-top:20px}
+.bundle .btag{position:absolute;top:-11px;right:14px;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:var(--cream);color:var(--ink);border-radius:6px;padding:6px 9px}
+.bundle.sel .btag{background:var(--accent);color:var(--on-accent)}
 ul.checks{list-style:none;padding:0;margin:16px 0 0}
 ul.checks li{margin:8px 0;padding-left:30px;position:relative;color:var(--text)}
 ul.checks li:before{content:'✓';position:absolute;left:4px;color:var(--accent);font-weight:700}
@@ -462,13 +469,13 @@ html.rm *,html.rm *:before,html.rm *:after{animation:none!important;transition:n
    ====================================================================== */
 const CONFIG = {
   checkoutUrl: "https://kaliteas.com",   // the product page link
-  saleText: "",                          // the current sale line
-  bundles: [                             // label, what's inside, price, link (empty link = checkoutUrl)
-    { label: "1 set",  contents: "", price: "", url: "" },
-    { label: "2 sets", contents: "", price: "", url: "" },
-    { label: "3 sets", contents: "", price: "", url: "" }
+  saleText: "Bundle promotion is valid till 11:59 PM", // the current sale line
+  bundles: [                             // from kaliteas.com: name, per-bag line, price, old price, discount, tag, link (empty link = checkoutUrl)
+    { label: "Buy 1 Get 1 FREE", contents: "€24,98/bag + FREE SHIPPING", price: "€49,95", was: "€99,90",  off: "50% OFF", tag: "",             url: "" },
+    { label: "Buy 2 Get 2 FREE", contents: "€17,49/bag + FREE SHIPPING", price: "€69,95", was: "€199,80", off: "65% OFF", tag: "MOST POPULAR", url: "" },
+    { label: "Buy 3 Get 3 FREE", contents: "€14,99/bag + FREE SHIPPING", price: "€89,95", was: "€299,70", off: "70% OFF", tag: "LOWEST PRICE", url: "" }
   ],
-  defaultBundle: 0,                      // which bundle starts selected (0 = first)
+  defaultBundle: 1,                      // which bundle starts selected (0 = first)
   ratingSummary: "★★★★★ 2,179 reviews",   // Kaliteas's real star rating and review count
   reviews: [                             // real reviews from kaliteas.com, word for word. photo: a file in src/photos/reviews/
     { text: "I am so excited about these bags. This brand new pair of Sketchers has sat in my closet for months after walking outdoors in the quarry with them I scrubbed them but could not get them cleaned. So they were the first to go in the bag. I actually had to wash them twice but what an amazing difference. I felt like had been treated to a pair of free new shoes! …", name: "Jan W.", detail: "Verified · 12/17/2026", stars: 5 },
@@ -495,6 +502,8 @@ const ph = t => `<mark class="ph">[${esc(t)}]</mark>`;
 const show = (v, t) => (filled(v) ? esc(v) : ph(t));
 const lerp = (a, b, p) => a + (b - a) * p;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+/* "€49,95", "$49.95" or "1.234,50" → a number */
+const toNumber = v => { let s = String(v || '').replace(/[^0-9,.]/g, ''); s = /,\d{1,2}$/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, ''); return parseFloat(s) || 0; };
 const easeOut = p => 1 - Math.pow(1 - p, 3);
 const easeIn = p => p * p * p;
 const easeInOut = p => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
@@ -650,11 +659,12 @@ function applyConfig() {
 function renderBundles() {
   const box = $('[data-bundles]'); if (!box) return;
   const list = CONFIG.bundles || [];
-  box.innerHTML = list.map((b, i) => `<label class="bundle">
+  box.innerHTML = list.map((b, i) => `<label class="bundle${filled(b.tag) ? ' tagged' : ''}">
+      ${filled(b.tag) ? `<span class="btag">${esc(b.tag)}</span>` : ''}
       <input type="radio" name="bundle" value="${i}">
       <span class="tick" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M4 9.5l3.2 3.2L14 6"/></svg></span>
       <span class="name">${show(b.label, 'BUNDLE NAME')}<span class="contents">${show(b.contents, "WHAT'S IN THIS BUNDLE")}</span></span>
-      <span class="price">${show(b.price, 'PRICE')}</span>
+      <span class="price">${filled(b.was) ? `<s class="was"><span class="sr">Was </span>${esc(b.was)}</s>` : ''}<span class="now">${show(b.price, 'PRICE')}</span>${filled(b.off) ? `<span class="off">${esc(b.off)}</span>` : ''}</span>
     </label>`).join('');
   const cta = $('a[data-cta="bundle"]');
   const pick = i => {
@@ -826,9 +836,9 @@ const VISUALS = {
     const price = (CONFIG.bundles && CONFIG.bundles[0] && CONFIG.bundles[0].price) || '';
     el.innerHTML = `<span class="pill">What it costs</span><div class="art"><div class="bars">
       <div><div class="bar-label"><span>A new pair of Hokas</span><strong>$180</strong></div><div class="bar b1"></div></div>
-      <div><div class="bar-label"><span>A set of Kaliteas bags</span><strong>${show(price, 'PRICE OF 1 SET')}</strong></div><div class="bar b2"></div></div>
+      <div><div class="bar-label"><span>Kaliteas bags for one pair</span><strong>${show(price, 'PRICE OF 1 SET')}</strong></div><div class="bar b2"></div></div>
     </div></div>`;
-    const n = parseFloat(String(price).replace(/[^0-9.]/g, '')), b2 = $('.b2', el);
+    const n = toNumber(price), b2 = $('.b2', el);
     if (n > 0) b2.style.width = clamp((n / 180) * 100, 8, 100) + '%'; else { b2.style.width = '25%'; b2.classList.add('ph-bar'); }
     const bars = $('.bars', el);
     if (RM) { bars.classList.add('in'); return null; }

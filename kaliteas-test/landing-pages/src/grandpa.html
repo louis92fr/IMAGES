@@ -156,13 +156,13 @@
    ====================================================================== */
 const CONFIG = {
   checkoutUrl: "https://kaliteas.com",   // the product page link
-  saleText: "",                          // the current sale line
-  bundles: [                             // label, what's inside, price, link (empty link = checkoutUrl)
-    { label: "1 set",  contents: "", price: "", url: "" },
-    { label: "2 sets", contents: "", price: "", url: "" },
-    { label: "3 sets", contents: "", price: "", url: "" }
+  saleText: "Bundle promotion is valid till 11:59 PM", // the current sale line
+  bundles: [                             // from kaliteas.com: name, per-bag line, price, old price, discount, tag, link (empty link = checkoutUrl)
+    { label: "Buy 1 Get 1 FREE", contents: "€24,98/bag + FREE SHIPPING", price: "€49,95", was: "€99,90",  off: "50% OFF", tag: "",             url: "" },
+    { label: "Buy 2 Get 2 FREE", contents: "€17,49/bag + FREE SHIPPING", price: "€69,95", was: "€199,80", off: "65% OFF", tag: "MOST POPULAR", url: "" },
+    { label: "Buy 3 Get 3 FREE", contents: "€14,99/bag + FREE SHIPPING", price: "€89,95", was: "€299,70", off: "70% OFF", tag: "LOWEST PRICE", url: "" }
   ],
-  defaultBundle: 0,                      // which bundle starts selected (0 = first)
+  defaultBundle: 1,                      // which bundle starts selected (0 = first)
   ratingSummary: "★★★★★ 2,179 reviews",   // Kaliteas's real star rating and review count
   reviews: [                             // real reviews from kaliteas.com, word for word. photo: a file in src/photos/reviews/
     { text: "Fabulous product! This WAY exceeded my expectations and I have already used them twice. I love my all white sneakers, and they seriously look like new after use. Don’t walk - RUN and buy!", name: "Melonie S.", detail: "Verified · 9/2/2026", stars: 5, photo: "melonie" },

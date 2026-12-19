@@ -155,13 +155,13 @@
    ====================================================================== */
 const CONFIG = {
   checkoutUrl: "https://kaliteas.com",   // the product page link
-  saleText: "",                          // the current sale line
-  bundles: [                             // label, what's inside, price, link (empty link = checkoutUrl)
-    { label: "1 set",  contents: "", price: "", url: "" },
-    { label: "2 sets", contents: "", price: "", url: "" },
-    { label: "3 sets", contents: "", price: "", url: "" }
+  saleText: "Bundle promotion is valid till 11:59 PM", // the current sale line
+  bundles: [                             // from kaliteas.com: name, per-bag line, price, old price, discount, tag, link (empty link = checkoutUrl)
+    { label: "Buy 1 Get 1 FREE", contents: "€24,98/bag + FREE SHIPPING", price: "€49,95", was: "€99,90",  off: "50% OFF", tag: "",             url: "" },
+    { label: "Buy 2 Get 2 FREE", contents: "€17,49/bag + FREE SHIPPING", price: "€69,95", was: "€199,80", off: "65% OFF", tag: "MOST POPULAR", url: "" },
+    { label: "Buy 3 Get 3 FREE", contents: "€14,99/bag + FREE SHIPPING", price: "€89,95", was: "€299,70", off: "70% OFF", tag: "LOWEST PRICE", url: "" }
   ],
-  defaultBundle: 0,                      // which bundle starts selected (0 = first)
+  defaultBundle: 1,                      // which bundle starts selected (0 = first)
   ratingSummary: "★★★★★ 2,179 reviews",   // Kaliteas's real star rating and review count
   reviews: [                             // real reviews from kaliteas.com, word for word. photo: a file in src/photos/reviews/
     { text: "I am so excited about these bags. This brand new pair of Sketchers has sat in my closet for months after walking outdoors in the quarry with them I scrubbed them but could not get them cleaned. So they were the first to go in the bag. I actually had to wash them twice but what an amazing difference. I felt like had been treated to a pair of free new shoes! …", name: "Jan W.", detail: "Verified · 12/17/2026", stars: 5 },

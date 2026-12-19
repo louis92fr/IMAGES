@@ -398,7 +398,7 @@ A native lives or dies on its first line, so it's worth writing 10 to 20 and tes
 
 ## Landing pages for Native 1 and Native 3
 
-I also built the page each of these two ads would send people to. It picks up the story right where the ad ends, with the same people and the same voice, and then does the things an ad can't: your real reviews, the offer, and a reason to get a set for every pair. I left prices and bundles as yellow placeholders because I didn't want to guess them, and the character photos are AI-made for the concept.
+I also built the page each of these two ads would send people to. It picks up the story right where the ad ends, with the same people and the same voice, and then does the things an ad can't: your real reviews, the offer, and a reason to get a set for every pair. The bundles and prices are the real ones from your site, and the character photos are AI-made for the concept.
 
 ### Grandpa page (follows Native 1)
 

@@ -180,7 +180,14 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .bundle.sel .tick svg{opacity:1}
 .bundle .name{font-weight:600;color:#fff;line-height:1.3}
 .bundle .contents{display:block;font-weight:400;color:var(--muted);font-size:.85em}
-.bundle .price{font-weight:700;color:#fff;text-align:right}
+.bundle .price{display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right;white-space:nowrap}
+.bundle .was{font-size:.8em;color:var(--muted);text-decoration-thickness:1.5px}
+.bundle .now{font-weight:700;color:#fff;font-size:1.15em;line-height:1.1}
+.bundle .off{font:700 11.5px/1 var(--sans);letter-spacing:.04em;color:var(--accent);background:#ffb98a1f;border-radius:100px;padding:5px 9px}
+.bundle.sel .off{background:var(--accent);color:var(--on-accent)}
+.bundle.tagged{margin-top:10px;padding-top:20px}
+.bundle .btag{position:absolute;top:-11px;right:14px;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:var(--cream);color:var(--ink);border-radius:6px;padding:6px 9px}
+.bundle.sel .btag{background:var(--accent);color:var(--on-accent)}
 ul.checks{list-style:none;padding:0;margin:16px 0 0}
 ul.checks li{margin:8px 0;padding-left:30px;position:relative;color:var(--text)}
 ul.checks li:before{content:'✓';position:absolute;left:4px;color:var(--accent);font-weight:700}
