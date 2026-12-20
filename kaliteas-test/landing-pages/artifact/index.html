@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landing page concepts for the Kaliteas test</title>
+<meta name="claude:search" content="Two concept landing pages made for a creative strategy job test, shown one at a time in a phone-sized story layout. Tabs switch between the Grandpa page and the Walt page, and each page is tapped through screen by screen with animations, reviews and a bundle picker. A banner says these are concept mockups, not an official store page, and the buy button is switched off.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#0E1A24;--cream:#F7F3EC;--accent:#FFB98A}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font:15px/1.4 Poppins,system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+.bar{flex:none;padding:10px 14px 10px;border-bottom:1px solid #ffffff1f;display:grid;gap:9px;justify-items:center;text-align:center}
+.bar p{margin:0;font-size:13px;line-height:1.35;color:#F7F3ECcc;max-width:640px}
+.bar b{color:var(--cream);font-weight:600}
+.tabs{display:flex;gap:6px;background:#ffffff14;border-radius:100px;padding:4px;width:min(100%,460px)}
+.tabs a{flex:1;min-height:44px;display:grid;place-items:center;border-radius:100px;color:var(--cream);text-decoration:none;font-weight:600;font-size:14px;line-height:1.2;padding:4px 10px}
+.tabs a[aria-current=page]{background:var(--accent);color:#14212C}
+.tabs a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tabs small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.frames{flex:1;position:relative}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--ink)}
+iframe[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="bar">
+  <p><b>Concept pages</b> for the Kaliteas creative strategy test, not an official Kaliteas page. The buy button is switched off.</p>
+  <nav class="tabs" aria-label="Choose a page">
+    <a href="#grandpa" data-page="grandpa">Grandpa page<small>after Native 1</small></a>
+    <a href="#walt" data-page="walt">Walt page<small>after Native 3</small></a>
+  </nav>
+</div>
+<div class="frames"></div>
+<script>
+{
+  const pages = { grandpa: 'Grandpa landing page', walt: 'Walt landing page' };
+  const box = document.querySelector('.frames');
+  const frames = {};
+  const show = () => {
+    const name = location.hash.slice(1) in pages ? location.hash.slice(1) : 'grandpa';
+    if (!frames[name]) {
+      const f = document.createElement('iframe');
+      f.src = name + '.html';
+      f.title = pages[name];
+      box.appendChild(f);
+      frames[name] = f;
+    }
+    for (const [k, f] of Object.entries(frames)) f.hidden = k !== name;
+    document.querySelectorAll('.tabs a').forEach(a => {
+      if (a.dataset.page === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
