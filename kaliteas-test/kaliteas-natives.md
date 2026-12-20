@@ -1,6 +1,6 @@
 # Kaliteas: CS Test Project, Native Ads
 
-Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. After the natives there's a bank of 10 more first lines per native, for testing, and at the very end, previews of the two landing pages I built to go with Natives 1 and 3.
+Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. After the natives you'll find a bonus set of 40 extra hooks to test, and at the very end, previews of the two landing pages I built to go with Natives 1 and 3.
 
 ---
 
@@ -80,9 +80,9 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 **3 hook variations** (each one replaces the first line; the native carries on from "My white Hokas go in the washing machine."):
 
-1. **The hack:** My grandpa's hack for washing Hokas in the machine takes ten seconds, and it saved my $180 shoes.
-2. **The washing machine box:** My grandpa ran a shoe store for 44 years. In the back room he kept a box of "defective" returns. My grandmother called it the washing machine box.
-3. **The sound:** If you can hear your shoes banging in the washer from the next room, my grandpa says turn it off. He sold shoes for 44 years.
+1. My grandpa's hack for washing Hokas in the machine takes ten seconds, and it saved my $180 shoes.
+2. My grandpa ran a shoe store for 44 years. In the back room he kept a box of "defective" returns. My grandmother called it the washing machine box.
+3. If you can hear your shoes banging in the washer from the next room, my grandpa says turn it off. He sold shoes for 44 years.
 
 ---
 
@@ -158,9 +158,9 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 **3 hook variations** (each one replaces the first line; the native carries on from "I've worn white sneakers since the eighties."):
 
-1. **Both problems in one line:** Scrubbing my white Hokas hurt my hands. The washing machine hurt my shoes. It took my hand therapist to fix both.
-2. **Embarrassing confession:** My hand therapist asked what had hurt most that week. I was too embarrassed to say it at first: scrubbing my shoes.
-3. **Pride and independence:** I'm 71, and I was not going to ask my daughter to come over and clean my shoes. But my hands just couldn't do it anymore.
+1. Scrubbing my white Hokas hurt my hands. The washing machine hurt my shoes. It took my hand therapist to fix both.
+2. My hand therapist asked what had hurt most that week. I was too embarrassed to say it at first: scrubbing my shoes.
+3. I'm 71, and I was not going to ask my daughter to come over and clean my shoes. But my hands just couldn't do it anymore.
 
 *Note: the hooks stay in first person ("my hands", "my arthritis"), never "your arthritis", so they stay within Meta's personal-attributes policy.*
 
@@ -256,9 +256,9 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 **3 hook variations** (each one replaces the first line; the native carries on from "I wear my white Hokas almost every day."):
 
-1. **Self-check:** Before you throw out your dirty white Hokas, turn them over. If you can still see the tread, they're not worn out. They're dirty. A shoe repairman taught me that the day I almost spent $180 on a new pair.
-2. **How she was raised:** My mother never threw out a pair of shoes without asking the shoe repairman first. I forgot that, and it almost cost me $180.
-3. **Insider secret:** People pay the shoe repairman in my town $20 a pair to clean their sneakers. The day I told him I was throwing out my white Hokas, he showed me how he does it.
+1. Before you throw out your dirty white Hokas, turn them over. If you can still see the tread, they're not worn out. They're dirty. A shoe repairman taught me that the day I almost spent $180 on a new pair.
+2. My mother never threw out a pair of shoes without asking the shoe repairman first. I forgot that, and it almost cost me $180.
+3. People pay the shoe repairman in my town $20 a pair to clean their sneakers. The day I told him I was throwing out my white Hokas, he showed me how he does it.
 
 ---
 
@@ -332,67 +332,67 @@ P.P.S. They give you 60 days. If your shoes don't come out clean, they refund yo
 
 **3 hook variations** (each one replaces the first line; the native carries on from "I'm 69. I was a machinist for 38 years."):
 
-1. **Workbench:** I cut my Hokas in half on my workbench to prove the factory cut corners. My wife ended the investigation in one sentence.
-2. **Side-by-side test:** Same shoe, bought the same day. One pair fell apart in four months. The other still looks new a year later. The difference wasn't the factory.
-3. **The belief:** If you think they just don't make shoes like they used to, I'm with you. I'd have bet my pension on it. I'd have lost.
+1. I cut my Hokas in half on my workbench to prove the factory cut corners. My wife ended the investigation in one sentence.
+2. Same shoe, bought the same day. One pair fell apart in four months. The other still looks new a year later. The difference wasn't the factory.
+3. If you think they just don't make shoes like they used to, I'm with you. I'd have bet my pension on it. I'd have lost.
 
 ---
 
-## First-line bank (for testing)
+## Bonus: 40 more hooks to test
 
-A native lives or dies on its first line, so it's worth writing 10 to 20 and testing the strongest. Here are 10 more for each native, each a different kind of opener. Any of them can replace the native's first line; the story carries on as written.
+On a native, the first line does most of the work. It decides whether someone stops scrolling, so it's usually the biggest lever you have on performance. Three hooks per ad felt like too few, so here are ten more for each native, each one opening the story from a different angle. Any of them can go straight in as the first line, and the rest of the native stays exactly as it is.
 
 ### Native 1: The grandpa hack
 
-1. **Bold statement:** My 91-year-old grandpa made me stop my washing machine halfway through a cycle. He was right.
-2. **Specific moment:** My grandpa pulled one dripping Hoka out of my washer, pressed the heel with his thumb, and said, "Yours is mush."
-3. **Confession:** I'd been wrecking my own Hokas for two years, and it took my 91-year-old grandpa about ten seconds to figure out how.
-4. **Doesn't add up yet:** My grandpa sold shoes for 44 years, and the first thing he told me about my $180 Hokas was to keep washing them in the machine.
-5. **Controversial take:** Everyone says never put your sneakers in the washing machine. My grandpa, who sold shoes for 44 years, says that's wrong.
-6. **Tension:** I knew the washing machine wasn't gentle on my Hokas. I didn't know it was turning the heels to mush.
-7. **Claim that needs explaining:** There's a sound a washing machine makes that a shoe man can hear from the next room. My grandpa heard it from the living room.
-8. **Specific experience:** When my shoes start thumping in the washer, I turn up the TV. My grandpa turned off the machine.
-9. **Confession:** My 91-year-old grandpa supervised my laundry from a kitchen chair, and I've never been so embarrassed or so grateful.
-10. **Specific moment:** My grandpa was a week out of knee surgery when he got out of his chair faster than I'd seen in years. My washing machine did that.
+1. My 91-year-old grandpa made me stop my washing machine halfway through a cycle. He was right.
+2. My grandpa pulled one dripping Hoka out of my washer, pressed the heel with his thumb, and said, "Yours is mush."
+3. I'd been wrecking my own Hokas for two years, and it took my 91-year-old grandpa about ten seconds to figure out how.
+4. My grandpa sold shoes for 44 years, and the first thing he told me about my $180 Hokas was to keep washing them in the machine.
+5. Everyone says never put your sneakers in the washing machine. My grandpa, who sold shoes for 44 years, says that's wrong.
+6. I knew the washing machine wasn't gentle on my Hokas. I didn't know it was turning the heels to mush.
+7. There's a sound a washing machine makes that a shoe man can hear from the next room. My grandpa heard it from the living room.
+8. When my shoes start thumping in the washer, I turn up the TV. My grandpa turned off the machine.
+9. My 91-year-old grandpa supervised my laundry from a kitchen chair, and I've never been so embarrassed or so grateful.
+10. My grandpa was a week out of knee surgery when he got out of his chair faster than I'd seen in years. My washing machine did that.
 
 ### Native 2: Scrubbing hurts
 
-1. **Confession:** I was too proud to tell anyone that scrubbing my shoes made my hands burn for the rest of the day.
-2. **Doesn't add up yet:** My hand therapist told me to stop cleaning my shoes. They've never been whiter.
-3. **Specific moment:** At lunch with my friends last spring, I caught myself tucking my feet under the chair so nobody would see my shoes.
-4. **Tension:** For 40 years I scrubbed my white shoes every Saturday. Then my thumbs quit, and I had to choose between my hands and my shoes.
-5. **Bold statement:** According to my hand therapist, the worst job I could give my hands was the one I'd done every Saturday for 40 years.
-6. **Claim that needs explaining:** Grey shoes were the first thing my arthritis took from me. I got them back without lifting a brush.
-7. **Confession:** My husband used to say I was the only woman in Ohio who ironed her shoelaces. Last year I let my white shoes go grey.
-8. **Controversial take:** I think a lot of women my age have quietly stopped wearing their white shoes, and it isn't because they stopped caring.
-9. **Specific moment:** I could hold an old toothbrush for two minutes before my knuckles started to burn. That was the end of 40 years of Saturday mornings.
-10. **Social proof:** Three ladies in my water aerobics class ordered the same thing I did after I told them why my shoes were white again.
+1. I was too proud to tell anyone that scrubbing my shoes made my hands burn for the rest of the day.
+2. My hand therapist told me to stop cleaning my shoes. They've never been whiter.
+3. At lunch with my friends last spring, I caught myself tucking my feet under the chair so nobody would see my shoes.
+4. For 40 years I scrubbed my white shoes every Saturday. Then my thumbs quit, and I had to choose between my hands and my shoes.
+5. According to my hand therapist, the worst job I could give my hands was the one I'd done every Saturday for 40 years.
+6. Grey shoes were the first thing my arthritis took from me. I got them back without lifting a brush.
+7. My husband used to say I was the only woman in Ohio who ironed her shoelaces. Last year I let my white shoes go grey.
+8. I think a lot of women my age have quietly stopped wearing their white shoes, and it isn't because they stopped caring.
+9. I could hold an old toothbrush for two minutes before my knuckles started to burn. That was the end of 40 years of Saturday mornings.
+10. Three ladies in my water aerobics class ordered the same thing I did after I told them why my shoes were white again.
 
 ### Native 3: Walt the shoe repairman
 
-1. **Specific moment:** I walked out of the shoe repair shop with one white Hoka, one grey Hoka, and $180 still in my purse.
-2. **Bold statement:** I had $180 in my purse and a pair of "worn out" Hokas on my feet. A shoe man with 50 years at the bench stopped me with three words.
-3. **Doesn't add up yet:** I spent an hour in a diner while a shoe repairman fixed my Hokas without touching a single stitch.
-4. **Confession:** I almost threw out a perfectly good pair of $180 Hokas because I didn't know the difference between worn out and dirty.
-5. **Tension:** My Hokas looked so finished that I'd stopped looking down on my walks. Turns out there was nothing wrong with them.
-6. **Claim that needs explaining:** There's a ten-second test that tells you whether your sneakers are worn out or just dirty. A shoe repairman showed me.
-7. **Specific experience:** If your white Hokas have a dark ring around the sole that nothing takes off, don't throw them out yet.
-8. **Controversial take:** A shoe repairman with 50 years at the bench told me most people throw out their sneakers too early. He proved it on mine.
-9. **Specific moment:** The shoe repairman on Main Street told me not to buy new Hokas, then took one of mine into the back for an hour.
-10. **Nostalgia:** The same little shoe repair shop that fixed my school shoes just saved me $180.
+1. I walked out of the shoe repair shop with one white Hoka, one grey Hoka, and $180 still in my purse.
+2. I had $180 in my purse and a pair of "worn out" Hokas on my feet. A shoe man with 50 years at the bench stopped me with three words.
+3. I spent an hour in a diner while a shoe repairman fixed my Hokas without touching a single stitch.
+4. I almost threw out a perfectly good pair of $180 Hokas because I didn't know the difference between worn out and dirty.
+5. My Hokas looked so finished that I'd stopped looking down on my walks. Turns out there was nothing wrong with them.
+6. There's a ten-second test that tells you whether your sneakers are worn out or just dirty. A shoe repairman showed me.
+7. If your white Hokas have a dark ring around the sole that nothing takes off, don't throw them out yet.
+8. A shoe repairman with 50 years at the bench told me most people throw out their sneakers too early. He proved it on mine.
+9. The shoe repairman on Main Street told me not to buy new Hokas, then took one of mine into the back for an hour.
+10. The same little shoe repair shop that fixed my school shoes just saved me $180.
 
 ### Native 4: The machinist
 
-1. **Doesn't add up yet:** I cut a $170 pair of Hokas in half to prove a point. I proved the opposite.
-2. **Tension:** I had a complaint email to a shoe company half written when my wife asked me one question.
-3. **Bold statement:** I was a machinist for 38 years. It took my wife about ten seconds to solve a problem I'd blamed on a shoe factory.
-4. **Claim that needs explaining:** The best-looking pair of shoes I own is the one I never wash.
-5. **Confession:** I owe a shoe company an apology. I never sent the email, but I owe it.
-6. **Tension:** Three pairs of Hokas in one year, at $170 a pair. I was ready to blame everybody but myself.
-7. **Bold statement:** I was ready to swear off Hokas for good. Turns out the problem was in my laundry room.
-8. **Controversial take:** Shoe companies get blamed for a lot of things that happen in a washing machine.
-9. **Specific experience:** If you wash your walking shoes with your work jeans on hot, read this before you buy another pair.
-10. **Machinist's logic:** When two identical parts wear out differently, a machinist looks for the one thing that's different. With my Hokas, it took about ten seconds to find.
+1. I cut a $170 pair of Hokas in half to prove a point. I proved the opposite.
+2. I had a complaint email to a shoe company half written when my wife asked me one question.
+3. I was a machinist for 38 years. It took my wife about ten seconds to solve a problem I'd blamed on a shoe factory.
+4. The best-looking pair of shoes I own is the one I never wash.
+5. I owe a shoe company an apology. I never sent the email, but I owe it.
+6. Three pairs of Hokas in one year, at $170 a pair. I was ready to blame everybody but myself.
+7. I was ready to swear off Hokas for good. Turns out the problem was in my laundry room.
+8. Shoe companies get blamed for a lot of things that happen in a washing machine.
+9. If you wash your walking shoes with your work jeans on hot, read this before you buy another pair.
+10. When two identical parts wear out differently, a machinist looks for the one thing that's different. With my Hokas, it took about ten seconds to find.
 
 ---
 
