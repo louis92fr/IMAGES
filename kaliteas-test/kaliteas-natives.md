@@ -1,6 +1,6 @@
 # Kaliteas: CS Test Project, Native Ads
 
-Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. After the natives you'll find a bonus set of 40 extra hooks to test, and at the very end, previews of the two landing pages I built to go with Natives 1 and 3.
+Natives 1 and 2 are the two the brief asks for: one proven angle (A) and one new angle. Natives 3 and 4 are extra: the other proven angle (B), and a second new angle written for the 1 in 3 buyers who are men. After the natives you'll find a bonus set of 40 extra hooks to test, and at the very end, a second bonus: animated landing pages for Natives 1 and 3.
 
 ---
 
@@ -396,9 +396,9 @@ On a native, the first line does most of the work. It decides whether someone st
 
 ---
 
-## Landing pages for Native 1 and Native 3
+## Bonus: animated landing pages
 
-I also built the page each of these two ads would send people to. It picks up the story right where the ad ends, with the same people and the same voice, and then does the things an ad can't: your real reviews, the offer, and a reason to get a set for every pair. The bundles and prices are the real ones from your site, and the character photos are AI-made for the concept.
+As a bonus, I also built animated landing pages for Native 1 and Native 3.
 
 ### Grandpa page (follows Native 1)
 
